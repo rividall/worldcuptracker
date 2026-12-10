@@ -71,7 +71,7 @@ On the dev machine (already done in this change):
 
 This switch also renames the app from `worldcup` to `futbol` (Docker project, containers, database user/name). The new project name gives a fresh, empty database, so `make reset-data` isn't needed this time; the old `worldcup_pgdata` volume stays behind untouched as a second backup.
 
-On cepelynvault, in `~/repositories/worldcup` (the repo and folder keep their name):
+On cepelynvault, in `~/repositories/worldcuptracker` (the repo and folder keep their name):
 ```bash
 git pull
 make backup-db                       # .env still says worldcup here → dumps the old DB to backups/futbol-<ts>.sql.gz (keep it)

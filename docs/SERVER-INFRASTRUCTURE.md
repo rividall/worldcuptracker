@@ -22,13 +22,13 @@ Last updated: 2026-12-10
 <!-- Add rows as your stack grows (Redis, worker, etc.) -->
 
 - **Subdomain**: futbol.buenalynch.com (pending; still served at worldcup.buenalynch.com until the move, then a 301 redirect)
-- **Compose file**: `~/repositories/worldcup/docker-compose.yml` (repo/folder keep the old name; Docker project is `futbol`)
+- **Compose file**: `~/repositories/worldcuptracker/docker-compose.yml` (repo/folder keep the old name; Docker project is `futbol`)
 - **Volumes**: `pgdata` (postgres data), `uploads`
 
 ## Notes
 
 Port assignments are managed centrally by the lynch-project-scaffolder skill. If you need to check what other ports are in use across all projects, refer to `_lynchProtocol/SERVER-INFRASTRUCTURE.md` in the parent workspace (not accessible from within this repo).
 
-**Competitions:** the live competition is set by `FOOTBALL_DATA_COMPETITION` in the server `.env` (`WC` → `CL` switch pending, see [competition-archive-deployment.md](research/competition-archive-deployment.md)). Archived competitions are static files inside the frontend image (`/archive/<slug>/`). No new ports, containers or tunnel rules. DB dumps from `make backup-db` go to `~/repositories/worldcup/backups/` (git-ignored).
+**Competitions:** the live competition is set by `FOOTBALL_DATA_COMPETITION` in the server `.env` (`WC` → `CL` switch pending, see [competition-archive-deployment.md](research/competition-archive-deployment.md)). Archived competitions are static files inside the frontend image (`/archive/<slug>/`). No new ports, containers or tunnel rules. DB dumps from `make backup-db` go to `~/repositories/worldcuptracker/backups/` (git-ignored).
 
 The backend needs outbound HTTPS to api.football-data.org for the hourly sync (outbound traffic works normally through the tunnel setup; nothing to configure).

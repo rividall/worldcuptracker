@@ -1,7 +1,7 @@
 # API Reference
 
 **Base URL (local):** `http://localhost:8006/api/v1`
-**Base URL (production):** `https://worldcup.buenalynch.com/api/v1`
+**Base URL (production):** `https://futbol.buenalynch.com/api/v1`
 
 **Interactive Documentation:** When running the backend, visit [http://localhost:8006/docs](http://localhost:8006/docs) for Swagger UI with live API testing.
 
@@ -9,11 +9,13 @@
 
 ## Overview
 
-worldcup is a **public read-only API**. There is no authentication, no user accounts, and no admin panel integration — by design. The frontend reads tournament data that the backend syncs hourly from football-data.org.
+futbol is a **public read-only API**. There is no authentication, no user accounts, and no admin panel integration — by design. The frontend reads tournament data that the backend syncs hourly from football-data.org.
+
+**One competition at a time.** The API serves whichever competition the backend mirrors (`FOOTBALL_DATA_COMPETITION`: `WC`, `CL`, …). Finished competitions are **not** served by this API. They are frozen static JSON snapshots at `/archive/<slug>/<endpoint>.json` (nginx static files, same response shapes as below, e.g. `/archive/worldcup2026/teams/760.json`). See [competition-archive-deployment.md](research/competition-archive-deployment.md).
 
 **Current Status:** 8 endpoints across 6 domains
 
-**Deployment:** This API runs as a Docker container on `cepelynvault`, exposed via Cloudflare Tunnel at `worldcup.buenalynch.com`. See [SERVER-INFRASTRUCTURE.md](SERVER-INFRASTRUCTURE.md) for the full traffic flow.
+**Deployment:** This API runs as a Docker container on `cepelynvault`, exposed via Cloudflare Tunnel at `futbol.buenalynch.com`. See [SERVER-INFRASTRUCTURE.md](SERVER-INFRASTRUCTURE.md) for the full traffic flow.
 
 ---
 
@@ -90,7 +92,9 @@ All tournament matches.
 
 | Method | Endpoint | Description | Auth |
 |--------|----------|-------------|------|
-| `GET`  | `/matches` | List matches. Query params: `?stage=` (GROUP_STAGE, LAST_32, LAST_16, QUARTER_FINALS, SEMI_FINALS, THIRD_PLACE, FINAL), `?status=` (SCHEDULED, LIVE, FINISHED) | Public |
+| `GET`  | `/matches` | List matches. Query params: `?stage=` (GROUP_STAGE, LEAGUE_STAGE, PLAYOFFS, LAST_32, LAST_16, QUARTER_FINALS, SEMI_FINALS, THIRD_PLACE, FINAL), `?status=` (SCHEDULED, LIVE, FINISHED) | Public |
+
+Every match object (here and wherever `MatchOut` appears) carries `matchday` (integer or null; added 2026-12-10 for the Champions League league phase). For a league-format competition, `/groups` returns a single entry named `"League phase"` with all 36 teams in `standings` and an empty `matches` list. The frontend reads league fixtures from `/matches` and groups them by `matchday`.
 
 ---
 
@@ -123,9 +127,14 @@ Knockout matches structured by round, ordered for the radial layout (teams on th
     }
   ],
   "third_place": { "...": "MatchOut shape, or null" },
+  "playoffs": { "stage": "PLAYOFFS", "matches": ["...BracketMatchOut, or null"] },
   "champion_team_id": null
 }
 ```
+
+**Rounds are derived from the data:** the tree starts at the earliest knockout stage present (`LAST_32` for the World Cup, `LAST_16` for the Champions League) and ends at `FINAL`. With no knockout fixtures yet, `rounds` is `[]`.
+
+**Entries are ties.** For single-match knockouts (World Cup) a tie *is* its match, and `legs` is `null`. For two-legged ties (Champions League): `id` is the first leg's id, the teams are oriented as in the first leg, `score` is the **aggregate** (goals in play) plus the last leg's shootout, `status`/`utc_date` are the live or next leg's (else the last leg's), `winner_team_id` is the aggregate winner, and `legs` holds both legs (`MatchOut`, chronological). Derivation: `app/services/ties.py`. `playoffs` holds the CL knockout play-offs outside the tree. Their `feeds_into_match_id` points at the R16 tie their winner was drawn into, and it's null until then.
 
 `position` is the match's index within its round, in bracket order — the frontend maps it to an angle on the circle. `feeds_into_match_id` links each match to the next round inward. Because football-data.org exposes no bracket adjacency, links are derived from winners (exact once a match is decided) with ID-order fallback for unresolved rounds — see [research/football-data-analysis.md](research/football-data-analysis.md) §5. `THIRD_PLACE` sits outside `rounds` in its own field.
 
@@ -172,6 +181,7 @@ Powers the **My Team** tab: a picker over all teams plus a single-team detail vi
     "goals_for": 7, "goals_against": 2, "goal_difference": 5, "points": 9
   },
   "matches": [ { "...": "MatchOut shape, chronological" } ],
+  "ties": ["...TieOut: the team's knockout ties, chronological, same shape as bracket entries (legs + aggregate winner)"],
   "scorers": [
     { "player_id": 3374, "player_name": "Kylian Mbappé", "nationality": "France",
       "goals": 6, "assists": 2, "penalties": null, "played_matches": 4 }
@@ -262,14 +272,15 @@ See [PROGRESS.md](PROGRESS.md) for upcoming API features by phase.
 | `name` | varchar(100) | e.g. "France" |
 | `tla` | varchar(3) | three-letter code, e.g. FRA |
 | `crest_url` | varchar(255) | flag/crest image URL from football-data.org |
-| `group_name` | varchar(2) nullable | "A".."L" |
+| `group_name` | varchar(30) nullable | "A".."L", or "League phase" (UCL) |
 
 ### `matches`
 | Column | Type | Notes |
 |--------|------|-------|
 | `id` | integer PK | football-data.org match id (external id) |
-| `stage` | varchar(20) | GROUP_STAGE / LAST_32 / LAST_16 / QUARTER_FINALS / SEMI_FINALS / THIRD_PLACE / FINAL |
-| `group_name` | varchar(2) nullable | set for group-stage matches |
+| `stage` | varchar(20) | GROUP_STAGE / LEAGUE_STAGE / PLAYOFFS / LAST_32 / LAST_16 / QUARTER_FINALS / SEMI_FINALS / THIRD_PLACE / FINAL |
+| `group_name` | varchar(30) nullable | set for group-stage matches (null for UCL league-phase matches) |
+| `matchday` | integer nullable | round number from the feed (migration 0003) |
 | `utc_date` | timestamptz | kickoff, stored UTC |
 | `status` | varchar(20) | SCHEDULED / TIMED / IN_PLAY / PAUSED / FINISHED |
 | `home_team_id` | integer FK → teams.id, nullable | null until qualified |
@@ -284,7 +295,7 @@ See [PROGRESS.md](PROGRESS.md) for upcoming API features by phase.
 | Column | Type | Notes |
 |--------|------|-------|
 | `id` | integer PK | auto-increment |
-| `group_name` | varchar(2) | "A".."L" |
+| `group_name` | varchar(30) | "A".."L", or "League phase" (UCL, one 36-team table) |
 | `team_id` | integer FK → teams.id | |
 | `position` | integer | 1-4 |
 | `played` / `won` / `drawn` / `lost` | integer | |

@@ -114,6 +114,20 @@ Consequence: bracket geometry for fully-unresolved future rounds now follows the
 
 ---
 
+## 5b. Champions League (league phase + two-legged ties), verified 2026-12-10
+
+Probed live: `/competitions/CL/{standings,matches}` for the current season, and `?season=2025` / `?season=2024` for the two finished seasons in the new format. **The free tier serves past seasons.** That's how the real 2025/26 knockouts became the test fixture `backend/tests/fixtures/cl_2025_26_knockouts.json`.
+
+- **Stages:** `LEAGUE_STAGE` (144 matches, matchdays 1–8), `PLAYOFFS` (16 = 8 ties), `LAST_16` (16), `QUARTER_FINALS` (8), `SEMI_FINALS` (4), `FINAL` (1, single match). No third-place match. The current season's feed lists **only the league phase** until the draws (season `endDate` 2027-01-27 for now).
+- **Standings label quirk:** the current season's table has `group: "League phase"` (12 chars, which overflowed our old `varchar(2)`, hence migration 0003). **Finished seasons send `group: null`** for the same table, plus `HOME`/`AWAY` splits. The sync names an unlabelled `LEAGUE_STAGE` TOTAL table "League phase" (`sync.UNLABELLED_TABLE_NAMES`).
+- **Legs:** every leg is its own match. Knockout `matchday` is the leg number (1/2), and the final has `matchday: null`. First legs get ids *k…k+7* and second legs *k+8…k+15*, in the same tie order (e.g. 552052 BEN–RMA ↔ 552060 RMA–BEN).
+- **Per-leg `winner` says nothing about the tie.** Juventus–Galatasaray 2nd leg: `winner: HOME_TEAM` (3–2 a.e.t.), yet Juventus went out 5–7 on aggregate. Ties are derived in `app/services/ties.py`: aggregate goals in play (`regularTime + extraTime`, no away goals) → shootout at the end of the last leg → feed winner as a last resort.
+- **Shootout scores:** the final (PSG–Arsenal) reports `fullTime` 5–4 with `regularTime` 1–1, `extraTime` 0–0, `penalties` 4–3. So `fullTime` includes the shootout, which confirms the existing sync rule: store `regularTime + extraTime` and keep the shootout separately.
+- **Bracket order:** R16 → QF → SF ids are in bracket order (consecutive pairs feed the next round). Verified on 2025/26: QF1 ← R16 552068/552069, … SF1 ← QF1/QF2. No `BRACKET_ORDER` pin needed. Play-off winners are drawn into R16 slots (not id-ordered), so the play-offs stay outside the radial tree and link to their R16 tie by winner.
+- **TLA collisions:** FC Bayern München and FC Barcelona both use `FCB`. Always key by team id, never by TLA.
+
+---
+
 ## 6. Alternatives Considered
 
 | Source | Verdict |

@@ -1,0 +1,282 @@
+{
+  "team": {
+    "id": 762,
+    "name": "Argentina",
+    "tla": "ARG",
+    "crest_url": "/archive/worldcup2026/crests/762.png"
+  },
+  "group_name": "J",
+  "standing": {
+    "position": 1,
+    "team": {
+      "id": 762,
+      "name": "Argentina",
+      "tla": "ARG",
+      "crest_url": "/archive/worldcup2026/crests/762.png"
+    },
+    "played": 3,
+    "won": 3,
+    "drawn": 0,
+    "lost": 0,
+    "goals_for": 8,
+    "goals_against": 1,
+    "goal_difference": 7,
+    "points": 9
+  },
+  "matches": [
+    {
+      "id": 537397,
+      "stage": "GROUP_STAGE",
+      "group_name": "J",
+      "utc_date": "2026-06-17T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "away_team": {
+        "id": 778,
+        "name": "Algeria",
+        "tla": "ALG",
+        "crest_url": "/archive/worldcup2026/crests/algeria.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 762
+    },
+    {
+      "id": 537399,
+      "stage": "GROUP_STAGE",
+      "group_name": "J",
+      "utc_date": "2026-06-22T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "away_team": {
+        "id": 816,
+        "name": "Austria",
+        "tla": "AUT",
+        "crest_url": "/archive/worldcup2026/crests/816.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 762
+    },
+    {
+      "id": 537401,
+      "stage": "GROUP_STAGE",
+      "group_name": "J",
+      "utc_date": "2026-06-28T02:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8049,
+        "name": "Jordan",
+        "tla": "JOR",
+        "crest_url": "/archive/worldcup2026/crests/8049.png"
+      },
+      "away_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 762
+    },
+    {
+      "id": 537427,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-03T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "away_team": {
+        "id": 1930,
+        "name": "Cape Verde Islands",
+        "tla": "CPV",
+        "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "EXTRA_TIME"
+      },
+      "winner_team_id": 762
+    },
+    {
+      "id": 537381,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-07T16:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "away_team": {
+        "id": 825,
+        "name": "Egypt",
+        "tla": "EGY",
+        "crest_url": "/archive/worldcup2026/crests/825.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 762
+    },
+    {
+      "id": 537386,
+      "stage": "QUARTER_FINALS",
+      "group_name": null,
+      "utc_date": "2026-07-12T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "away_team": {
+        "id": 788,
+        "name": "Switzerland",
+        "tla": "SUI",
+        "crest_url": "/archive/worldcup2026/crests/788.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "EXTRA_TIME"
+      },
+      "winner_team_id": 762
+    },
+    {
+      "id": 537388,
+      "stage": "SEMI_FINALS",
+      "group_name": null,
+      "utc_date": "2026-07-15T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 770,
+        "name": "England",
+        "tla": "ENG",
+        "crest_url": "/archive/worldcup2026/crests/770.svg"
+      },
+      "away_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 762
+    },
+    {
+      "id": 537390,
+      "stage": "FINAL",
+      "group_name": null,
+      "utc_date": "2026-07-19T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "away_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "EXTRA_TIME"
+      },
+      "winner_team_id": 760
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 3218,
+      "player_name": "Lionel Messi",
+      "nationality": "Argentina",
+      "team_id": 762,
+      "team_tla": "ARG",
+      "team_crest": "/archive/worldcup2026/crests/762.png",
+      "goals": 8,
+      "assists": 4,
+      "penalties": null,
+      "played_matches": 8
+    },
+    {
+      "player_id": 3220,
+      "player_name": "Lautaro Martínez",
+      "nationality": "Argentina",
+      "team_id": 762,
+      "team_tla": "ARG",
+      "team_crest": "/archive/worldcup2026/crests/762.png",
+      "goals": 3,
+      "assists": 1,
+      "penalties": 1,
+      "played_matches": 8
+    },
+    {
+      "player_id": 102603,
+      "player_name": "Enzo Fernández",
+      "nationality": "Argentina",
+      "team_id": 762,
+      "team_tla": "ARG",
+      "team_crest": "/archive/worldcup2026/crests/762.png",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 8
+    }
+  ]
+}

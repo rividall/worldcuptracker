@@ -1,0 +1,216 @@
+{
+  "team": {
+    "id": 8872,
+    "name": "Norway",
+    "tla": "NOR",
+    "crest_url": "/archive/worldcup2026/crests/813.svg"
+  },
+  "group_name": "I",
+  "standing": {
+    "position": 2,
+    "team": {
+      "id": 8872,
+      "name": "Norway",
+      "tla": "NOR",
+      "crest_url": "/archive/worldcup2026/crests/813.svg"
+    },
+    "played": 3,
+    "won": 2,
+    "drawn": 0,
+    "lost": 1,
+    "goals_for": 8,
+    "goals_against": 7,
+    "goal_difference": 1,
+    "points": 6
+  },
+  "matches": [
+    {
+      "id": 537392,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-16T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8062,
+        "name": "Iraq",
+        "tla": "IRQ",
+        "crest_url": "/archive/worldcup2026/crests/iraq.svg"
+      },
+      "away_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 4,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8872
+    },
+    {
+      "id": 537394,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-23T00:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "away_team": {
+        "id": 804,
+        "name": "Senegal",
+        "tla": "SEN",
+        "crest_url": "/archive/worldcup2026/crests/senegal.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8872
+    },
+    {
+      "id": 537395,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-26T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "away_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 4,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    },
+    {
+      "id": 537424,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-30T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 1935,
+        "name": "Ivory Coast",
+        "tla": "CIV",
+        "crest_url": "/archive/worldcup2026/crests/787.svg"
+      },
+      "away_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8872
+    },
+    {
+      "id": 537377,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-05T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 764,
+        "name": "Brazil",
+        "tla": "BRA",
+        "crest_url": "/archive/worldcup2026/crests/764.svg"
+      },
+      "away_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8872
+    },
+    {
+      "id": 537385,
+      "stage": "QUARTER_FINALS",
+      "group_name": null,
+      "utc_date": "2026-07-11T21:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "away_team": {
+        "id": 770,
+        "name": "England",
+        "tla": "ENG",
+        "crest_url": "/archive/worldcup2026/crests/770.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "EXTRA_TIME"
+      },
+      "winner_team_id": 770
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 38101,
+      "player_name": "Erling Haaland",
+      "nationality": "Norway",
+      "team_id": 8872,
+      "team_tla": "NOR",
+      "team_crest": "/archive/worldcup2026/crests/813.svg",
+      "goals": 7,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 6
+    },
+    {
+      "player_id": 44032,
+      "player_name": "Leo Østigård",
+      "nationality": "Norway",
+      "team_id": 8872,
+      "team_tla": "NOR",
+      "team_crest": "/archive/worldcup2026/crests/813.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 6
+    }
+  ]
+}

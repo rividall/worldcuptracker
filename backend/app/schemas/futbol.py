@@ -22,6 +22,7 @@ class MatchOut(BaseModel):
     id: int
     stage: str
     group_name: str | None = None
+    matchday: int | None = None
     utc_date: datetime
     status: str
     home_team: TeamOut | None = None
@@ -49,7 +50,19 @@ class GroupOut(BaseModel):
     matches: list[MatchOut]
 
 
-class BracketMatchOut(MatchOut):
+class TieOut(MatchOut):
+    """A knockout tie. Single-match ties (World Cup) are exactly their match.
+
+    Two-legged ties (Champions League): `id` = first leg's id, teams oriented as
+    in the first leg, `score` = aggregate (in play) + last leg's shootout,
+    `status`/`utc_date` = the live or next leg (else the last), `winner_team_id`
+    = aggregate winner, and `legs` = both legs, chronological.
+    """
+
+    legs: list[MatchOut] | None = None
+
+
+class BracketMatchOut(TieOut):
     position: int
     feeds_into_match_id: int | None = None
 
@@ -62,6 +75,9 @@ class RoundOut(BaseModel):
 class BracketOut(BaseModel):
     rounds: list[RoundOut]
     third_place: MatchOut | None = None
+    # Champions League knockout play-offs: outside the radial tree (winners are
+    # drawn into Round of 16 slots); feeds_into_match_id links each to its R16 tie.
+    playoffs: RoundOut | None = None
     champion_team_id: int | None = None
 
 
@@ -95,6 +111,8 @@ class TeamDetailOut(BaseModel):
     standing: StandingOut | None = None
     matches: list[MatchOut]
     scorers: list[ScorerOut]
+    # The team's knockout ties (legs + aggregate winner), for status and leg labels.
+    ties: list[TieOut] = []
 
 
 class TournamentTotalsOut(BaseModel):

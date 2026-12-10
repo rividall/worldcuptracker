@@ -1,0 +1,956 @@
+{
+  "rounds": [
+    {
+      "stage": "LAST_32",
+      "matches": [
+        {
+          "id": 537415,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-06-29T20:30:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 759,
+            "name": "Germany",
+            "tla": "GER",
+            "crest_url": "/archive/worldcup2026/crests/759.svg"
+          },
+          "away_team": {
+            "id": 761,
+            "name": "Paraguay",
+            "tla": "PAR",
+            "crest_url": "/archive/worldcup2026/crests/761.svg"
+          },
+          "score": {
+            "home": 1,
+            "away": 1,
+            "penalties_home": 3,
+            "penalties_away": 4,
+            "duration": "PENALTY_SHOOTOUT"
+          },
+          "winner_team_id": 761,
+          "position": 0,
+          "feeds_into_match_id": 537375
+        },
+        {
+          "id": 537416,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-06-30T21:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 773,
+            "name": "France",
+            "tla": "FRA",
+            "crest_url": "/archive/worldcup2026/crests/773.svg"
+          },
+          "away_team": {
+            "id": 792,
+            "name": "Sweden",
+            "tla": "SWE",
+            "crest_url": "/archive/worldcup2026/crests/792.svg"
+          },
+          "score": {
+            "home": 3,
+            "away": 0,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 773,
+          "position": 1,
+          "feeds_into_match_id": 537375
+        },
+        {
+          "id": 537417,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-06-28T19:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 774,
+            "name": "South Africa",
+            "tla": "RSA",
+            "crest_url": "/archive/worldcup2026/crests/9396.svg"
+          },
+          "away_team": {
+            "id": 828,
+            "name": "Canada",
+            "tla": "CAN",
+            "crest_url": "/archive/worldcup2026/crests/canada.svg"
+          },
+          "score": {
+            "home": 0,
+            "away": 1,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 828,
+          "position": 2,
+          "feeds_into_match_id": 537376
+        },
+        {
+          "id": 537418,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-06-30T01:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 8601,
+            "name": "Netherlands",
+            "tla": "NED",
+            "crest_url": "/archive/worldcup2026/crests/8601.svg"
+          },
+          "away_team": {
+            "id": 815,
+            "name": "Morocco",
+            "tla": "MAR",
+            "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+          },
+          "score": {
+            "home": 1,
+            "away": 1,
+            "penalties_home": 2,
+            "penalties_away": 3,
+            "duration": "PENALTY_SHOOTOUT"
+          },
+          "winner_team_id": 815,
+          "position": 3,
+          "feeds_into_match_id": 537376
+        },
+        {
+          "id": 537419,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-07-02T23:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 765,
+            "name": "Portugal",
+            "tla": "POR",
+            "crest_url": "/archive/worldcup2026/crests/765.svg"
+          },
+          "away_team": {
+            "id": 799,
+            "name": "Croatia",
+            "tla": "CRO",
+            "crest_url": "/archive/worldcup2026/crests/799.svg"
+          },
+          "score": {
+            "home": 2,
+            "away": 1,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 765,
+          "position": 4,
+          "feeds_into_match_id": 537379
+        },
+        {
+          "id": 537420,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-07-02T19:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 760,
+            "name": "Spain",
+            "tla": "ESP",
+            "crest_url": "/archive/worldcup2026/crests/760.svg"
+          },
+          "away_team": {
+            "id": 816,
+            "name": "Austria",
+            "tla": "AUT",
+            "crest_url": "/archive/worldcup2026/crests/816.svg"
+          },
+          "score": {
+            "home": 3,
+            "away": 0,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 760,
+          "position": 5,
+          "feeds_into_match_id": 537379
+        },
+        {
+          "id": 537421,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-07-02T00:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 771,
+            "name": "United States",
+            "tla": "USA",
+            "crest_url": "/archive/worldcup2026/crests/usa.svg"
+          },
+          "away_team": {
+            "id": 1060,
+            "name": "Bosnia-Herzegovina",
+            "tla": "BIH",
+            "crest_url": "/archive/worldcup2026/crests/bosnia.svg"
+          },
+          "score": {
+            "home": 2,
+            "away": 0,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 771,
+          "position": 6,
+          "feeds_into_match_id": 537380
+        },
+        {
+          "id": 537422,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-07-01T20:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 805,
+            "name": "Belgium",
+            "tla": "BEL",
+            "crest_url": "/archive/worldcup2026/crests/805.svg"
+          },
+          "away_team": {
+            "id": 804,
+            "name": "Senegal",
+            "tla": "SEN",
+            "crest_url": "/archive/worldcup2026/crests/senegal.svg"
+          },
+          "score": {
+            "home": 3,
+            "away": 2,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "EXTRA_TIME"
+          },
+          "winner_team_id": 805,
+          "position": 7,
+          "feeds_into_match_id": 537380
+        },
+        {
+          "id": 537423,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-06-29T17:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 764,
+            "name": "Brazil",
+            "tla": "BRA",
+            "crest_url": "/archive/worldcup2026/crests/764.svg"
+          },
+          "away_team": {
+            "id": 766,
+            "name": "Japan",
+            "tla": "JPN",
+            "crest_url": "/archive/worldcup2026/crests/766.svg"
+          },
+          "score": {
+            "home": 2,
+            "away": 1,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 764,
+          "position": 8,
+          "feeds_into_match_id": 537377
+        },
+        {
+          "id": 537424,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-06-30T17:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 1935,
+            "name": "Ivory Coast",
+            "tla": "CIV",
+            "crest_url": "/archive/worldcup2026/crests/787.svg"
+          },
+          "away_team": {
+            "id": 8872,
+            "name": "Norway",
+            "tla": "NOR",
+            "crest_url": "/archive/worldcup2026/crests/813.svg"
+          },
+          "score": {
+            "home": 1,
+            "away": 2,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 8872,
+          "position": 9,
+          "feeds_into_match_id": 537377
+        },
+        {
+          "id": 537425,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-07-01T02:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 769,
+            "name": "Mexico",
+            "tla": "MEX",
+            "crest_url": "/archive/worldcup2026/crests/769.svg"
+          },
+          "away_team": {
+            "id": 791,
+            "name": "Ecuador",
+            "tla": "ECU",
+            "crest_url": "/archive/worldcup2026/crests/791.svg"
+          },
+          "score": {
+            "home": 2,
+            "away": 0,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 769,
+          "position": 10,
+          "feeds_into_match_id": 537378
+        },
+        {
+          "id": 537426,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-07-01T16:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 770,
+            "name": "England",
+            "tla": "ENG",
+            "crest_url": "/archive/worldcup2026/crests/770.svg"
+          },
+          "away_team": {
+            "id": 1934,
+            "name": "Congo DR",
+            "tla": "COD",
+            "crest_url": "/archive/worldcup2026/crests/congo_dr.svg"
+          },
+          "score": {
+            "home": 2,
+            "away": 1,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 770,
+          "position": 11,
+          "feeds_into_match_id": 537378
+        },
+        {
+          "id": 537427,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-07-03T22:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 762,
+            "name": "Argentina",
+            "tla": "ARG",
+            "crest_url": "/archive/worldcup2026/crests/762.png"
+          },
+          "away_team": {
+            "id": 1930,
+            "name": "Cape Verde Islands",
+            "tla": "CPV",
+            "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+          },
+          "score": {
+            "home": 3,
+            "away": 2,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "EXTRA_TIME"
+          },
+          "winner_team_id": 762,
+          "position": 12,
+          "feeds_into_match_id": 537381
+        },
+        {
+          "id": 537428,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-07-03T18:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 779,
+            "name": "Australia",
+            "tla": "AUS",
+            "crest_url": "/archive/worldcup2026/crests/779.svg"
+          },
+          "away_team": {
+            "id": 825,
+            "name": "Egypt",
+            "tla": "EGY",
+            "crest_url": "/archive/worldcup2026/crests/825.svg"
+          },
+          "score": {
+            "home": 1,
+            "away": 1,
+            "penalties_home": 2,
+            "penalties_away": 4,
+            "duration": "PENALTY_SHOOTOUT"
+          },
+          "winner_team_id": 825,
+          "position": 13,
+          "feeds_into_match_id": 537381
+        },
+        {
+          "id": 537429,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-07-03T03:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 788,
+            "name": "Switzerland",
+            "tla": "SUI",
+            "crest_url": "/archive/worldcup2026/crests/788.svg"
+          },
+          "away_team": {
+            "id": 778,
+            "name": "Algeria",
+            "tla": "ALG",
+            "crest_url": "/archive/worldcup2026/crests/algeria.svg"
+          },
+          "score": {
+            "home": 2,
+            "away": 0,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 788,
+          "position": 14,
+          "feeds_into_match_id": 537382
+        },
+        {
+          "id": 537430,
+          "stage": "LAST_32",
+          "group_name": null,
+          "utc_date": "2026-07-04T01:30:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 818,
+            "name": "Colombia",
+            "tla": "COL",
+            "crest_url": "/archive/worldcup2026/crests/818.svg"
+          },
+          "away_team": {
+            "id": 763,
+            "name": "Ghana",
+            "tla": "GHA",
+            "crest_url": "/archive/worldcup2026/crests/ghana.svg"
+          },
+          "score": {
+            "home": 1,
+            "away": 0,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 818,
+          "position": 15,
+          "feeds_into_match_id": 537382
+        }
+      ]
+    },
+    {
+      "stage": "LAST_16",
+      "matches": [
+        {
+          "id": 537375,
+          "stage": "LAST_16",
+          "group_name": null,
+          "utc_date": "2026-07-04T21:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 761,
+            "name": "Paraguay",
+            "tla": "PAR",
+            "crest_url": "/archive/worldcup2026/crests/761.svg"
+          },
+          "away_team": {
+            "id": 773,
+            "name": "France",
+            "tla": "FRA",
+            "crest_url": "/archive/worldcup2026/crests/773.svg"
+          },
+          "score": {
+            "home": 0,
+            "away": 1,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 773,
+          "position": 0,
+          "feeds_into_match_id": 537383
+        },
+        {
+          "id": 537376,
+          "stage": "LAST_16",
+          "group_name": null,
+          "utc_date": "2026-07-04T17:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 828,
+            "name": "Canada",
+            "tla": "CAN",
+            "crest_url": "/archive/worldcup2026/crests/canada.svg"
+          },
+          "away_team": {
+            "id": 815,
+            "name": "Morocco",
+            "tla": "MAR",
+            "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+          },
+          "score": {
+            "home": 0,
+            "away": 3,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 815,
+          "position": 1,
+          "feeds_into_match_id": 537383
+        },
+        {
+          "id": 537379,
+          "stage": "LAST_16",
+          "group_name": null,
+          "utc_date": "2026-07-06T19:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 765,
+            "name": "Portugal",
+            "tla": "POR",
+            "crest_url": "/archive/worldcup2026/crests/765.svg"
+          },
+          "away_team": {
+            "id": 760,
+            "name": "Spain",
+            "tla": "ESP",
+            "crest_url": "/archive/worldcup2026/crests/760.svg"
+          },
+          "score": {
+            "home": 0,
+            "away": 1,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 760,
+          "position": 2,
+          "feeds_into_match_id": 537384
+        },
+        {
+          "id": 537380,
+          "stage": "LAST_16",
+          "group_name": null,
+          "utc_date": "2026-07-07T00:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 771,
+            "name": "United States",
+            "tla": "USA",
+            "crest_url": "/archive/worldcup2026/crests/usa.svg"
+          },
+          "away_team": {
+            "id": 805,
+            "name": "Belgium",
+            "tla": "BEL",
+            "crest_url": "/archive/worldcup2026/crests/805.svg"
+          },
+          "score": {
+            "home": 1,
+            "away": 4,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 805,
+          "position": 3,
+          "feeds_into_match_id": 537384
+        },
+        {
+          "id": 537377,
+          "stage": "LAST_16",
+          "group_name": null,
+          "utc_date": "2026-07-05T20:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 764,
+            "name": "Brazil",
+            "tla": "BRA",
+            "crest_url": "/archive/worldcup2026/crests/764.svg"
+          },
+          "away_team": {
+            "id": 8872,
+            "name": "Norway",
+            "tla": "NOR",
+            "crest_url": "/archive/worldcup2026/crests/813.svg"
+          },
+          "score": {
+            "home": 1,
+            "away": 2,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 8872,
+          "position": 4,
+          "feeds_into_match_id": 537385
+        },
+        {
+          "id": 537378,
+          "stage": "LAST_16",
+          "group_name": null,
+          "utc_date": "2026-07-06T01:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 769,
+            "name": "Mexico",
+            "tla": "MEX",
+            "crest_url": "/archive/worldcup2026/crests/769.svg"
+          },
+          "away_team": {
+            "id": 770,
+            "name": "England",
+            "tla": "ENG",
+            "crest_url": "/archive/worldcup2026/crests/770.svg"
+          },
+          "score": {
+            "home": 2,
+            "away": 3,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 770,
+          "position": 5,
+          "feeds_into_match_id": 537385
+        },
+        {
+          "id": 537381,
+          "stage": "LAST_16",
+          "group_name": null,
+          "utc_date": "2026-07-07T16:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 762,
+            "name": "Argentina",
+            "tla": "ARG",
+            "crest_url": "/archive/worldcup2026/crests/762.png"
+          },
+          "away_team": {
+            "id": 825,
+            "name": "Egypt",
+            "tla": "EGY",
+            "crest_url": "/archive/worldcup2026/crests/825.svg"
+          },
+          "score": {
+            "home": 3,
+            "away": 2,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 762,
+          "position": 6,
+          "feeds_into_match_id": 537386
+        },
+        {
+          "id": 537382,
+          "stage": "LAST_16",
+          "group_name": null,
+          "utc_date": "2026-07-07T20:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 788,
+            "name": "Switzerland",
+            "tla": "SUI",
+            "crest_url": "/archive/worldcup2026/crests/788.svg"
+          },
+          "away_team": {
+            "id": 818,
+            "name": "Colombia",
+            "tla": "COL",
+            "crest_url": "/archive/worldcup2026/crests/818.svg"
+          },
+          "score": {
+            "home": 0,
+            "away": 0,
+            "penalties_home": 4,
+            "penalties_away": 3,
+            "duration": "PENALTY_SHOOTOUT"
+          },
+          "winner_team_id": 788,
+          "position": 7,
+          "feeds_into_match_id": 537386
+        }
+      ]
+    },
+    {
+      "stage": "QUARTER_FINALS",
+      "matches": [
+        {
+          "id": 537383,
+          "stage": "QUARTER_FINALS",
+          "group_name": null,
+          "utc_date": "2026-07-09T20:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 773,
+            "name": "France",
+            "tla": "FRA",
+            "crest_url": "/archive/worldcup2026/crests/773.svg"
+          },
+          "away_team": {
+            "id": 815,
+            "name": "Morocco",
+            "tla": "MAR",
+            "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+          },
+          "score": {
+            "home": 2,
+            "away": 0,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 773,
+          "position": 0,
+          "feeds_into_match_id": 537387
+        },
+        {
+          "id": 537384,
+          "stage": "QUARTER_FINALS",
+          "group_name": null,
+          "utc_date": "2026-07-10T19:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 760,
+            "name": "Spain",
+            "tla": "ESP",
+            "crest_url": "/archive/worldcup2026/crests/760.svg"
+          },
+          "away_team": {
+            "id": 805,
+            "name": "Belgium",
+            "tla": "BEL",
+            "crest_url": "/archive/worldcup2026/crests/805.svg"
+          },
+          "score": {
+            "home": 2,
+            "away": 1,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 760,
+          "position": 1,
+          "feeds_into_match_id": 537387
+        },
+        {
+          "id": 537385,
+          "stage": "QUARTER_FINALS",
+          "group_name": null,
+          "utc_date": "2026-07-11T21:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 8872,
+            "name": "Norway",
+            "tla": "NOR",
+            "crest_url": "/archive/worldcup2026/crests/813.svg"
+          },
+          "away_team": {
+            "id": 770,
+            "name": "England",
+            "tla": "ENG",
+            "crest_url": "/archive/worldcup2026/crests/770.svg"
+          },
+          "score": {
+            "home": 1,
+            "away": 2,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "EXTRA_TIME"
+          },
+          "winner_team_id": 770,
+          "position": 2,
+          "feeds_into_match_id": 537388
+        },
+        {
+          "id": 537386,
+          "stage": "QUARTER_FINALS",
+          "group_name": null,
+          "utc_date": "2026-07-12T01:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 762,
+            "name": "Argentina",
+            "tla": "ARG",
+            "crest_url": "/archive/worldcup2026/crests/762.png"
+          },
+          "away_team": {
+            "id": 788,
+            "name": "Switzerland",
+            "tla": "SUI",
+            "crest_url": "/archive/worldcup2026/crests/788.svg"
+          },
+          "score": {
+            "home": 3,
+            "away": 1,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "EXTRA_TIME"
+          },
+          "winner_team_id": 762,
+          "position": 3,
+          "feeds_into_match_id": 537388
+        }
+      ]
+    },
+    {
+      "stage": "SEMI_FINALS",
+      "matches": [
+        {
+          "id": 537387,
+          "stage": "SEMI_FINALS",
+          "group_name": null,
+          "utc_date": "2026-07-14T19:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 773,
+            "name": "France",
+            "tla": "FRA",
+            "crest_url": "/archive/worldcup2026/crests/773.svg"
+          },
+          "away_team": {
+            "id": 760,
+            "name": "Spain",
+            "tla": "ESP",
+            "crest_url": "/archive/worldcup2026/crests/760.svg"
+          },
+          "score": {
+            "home": 0,
+            "away": 2,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 760,
+          "position": 0,
+          "feeds_into_match_id": 537390
+        },
+        {
+          "id": 537388,
+          "stage": "SEMI_FINALS",
+          "group_name": null,
+          "utc_date": "2026-07-15T19:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 770,
+            "name": "England",
+            "tla": "ENG",
+            "crest_url": "/archive/worldcup2026/crests/770.svg"
+          },
+          "away_team": {
+            "id": 762,
+            "name": "Argentina",
+            "tla": "ARG",
+            "crest_url": "/archive/worldcup2026/crests/762.png"
+          },
+          "score": {
+            "home": 1,
+            "away": 2,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "REGULAR"
+          },
+          "winner_team_id": 762,
+          "position": 1,
+          "feeds_into_match_id": 537390
+        }
+      ]
+    },
+    {
+      "stage": "FINAL",
+      "matches": [
+        {
+          "id": 537390,
+          "stage": "FINAL",
+          "group_name": null,
+          "utc_date": "2026-07-19T19:00:00Z",
+          "status": "FINISHED",
+          "home_team": {
+            "id": 760,
+            "name": "Spain",
+            "tla": "ESP",
+            "crest_url": "/archive/worldcup2026/crests/760.svg"
+          },
+          "away_team": {
+            "id": 762,
+            "name": "Argentina",
+            "tla": "ARG",
+            "crest_url": "/archive/worldcup2026/crests/762.png"
+          },
+          "score": {
+            "home": 1,
+            "away": 0,
+            "penalties_home": null,
+            "penalties_away": null,
+            "duration": "EXTRA_TIME"
+          },
+          "winner_team_id": 760,
+          "position": 0,
+          "feeds_into_match_id": null
+        }
+      ]
+    }
+  ],
+  "third_place": {
+    "id": 537389,
+    "stage": "THIRD_PLACE",
+    "group_name": null,
+    "utc_date": "2026-07-18T21:00:00Z",
+    "status": "FINISHED",
+    "home_team": {
+      "id": 773,
+      "name": "France",
+      "tla": "FRA",
+      "crest_url": "/archive/worldcup2026/crests/773.svg"
+    },
+    "away_team": {
+      "id": 770,
+      "name": "England",
+      "tla": "ENG",
+      "crest_url": "/archive/worldcup2026/crests/770.svg"
+    },
+    "score": {
+      "home": 4,
+      "away": 6,
+      "penalties_home": null,
+      "penalties_away": null,
+      "duration": "REGULAR"
+    },
+    "winner_team_id": 770
+  },
+  "champion_team_id": 760
+}

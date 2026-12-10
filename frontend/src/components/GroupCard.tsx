@@ -1,9 +1,9 @@
-import type { Group, Match } from "@/api/types";
+import type { Group, Match, Standing } from "@/api/types";
 import { isLive } from "@/api/types";
 import LiveBadge from "@/components/LiveBadge";
 import { useKickoffFormatter } from "@/lib/timezone";
 
-const KICKOFF_OPTS: Intl.DateTimeFormatOptions = {
+export const KICKOFF_OPTS: Intl.DateTimeFormatOptions = {
   month: "short",
   day: "numeric",
   hour: "2-digit",
@@ -11,7 +11,7 @@ const KICKOFF_OPTS: Intl.DateTimeFormatOptions = {
   timeZoneName: "short",
 };
 
-function MatchRow({ match, kickoffFormat }: { match: Match; kickoffFormat: Intl.DateTimeFormat }) {
+export function MatchRow({ match, kickoffFormat }: { match: Match; kickoffFormat: Intl.DateTimeFormat }) {
   const played = match.score.home !== null;
   return (
     <li className={`match-row${isLive(match) ? " is-live" : ""}`}>
@@ -45,42 +45,55 @@ function MatchRow({ match, kickoffFormat }: { match: Match; kickoffFormat: Intl.
   );
 }
 
+/** Standings table shared by group cards and the league-phase table. `rowClass` marks qualification zones. */
+export function StandingsTable({
+  standings,
+  rowClass,
+}: {
+  standings: Standing[];
+  rowClass: (row: Standing) => string;
+}) {
+  return (
+    <table className="standings">
+      <thead>
+        <tr>
+          <th className="pos">#</th>
+          <th className="team">Team</th>
+          <th>P</th>
+          <th>W</th>
+          <th>D</th>
+          <th>L</th>
+          <th>GD</th>
+          <th className="pts">Pts</th>
+        </tr>
+      </thead>
+      <tbody>
+        {standings.map((row) => (
+          <tr key={row.team.id} className={rowClass(row)}>
+            <td className="pos">{row.position}</td>
+            <td className="team">
+              {row.team.crest_url && <img src={row.team.crest_url} alt="" className="crest-sm" />}
+              <span className="team-name">{row.team.name}</span>
+            </td>
+            <td>{row.played}</td>
+            <td>{row.won}</td>
+            <td>{row.drawn}</td>
+            <td>{row.lost}</td>
+            <td>{row.goal_difference > 0 ? `+${row.goal_difference}` : row.goal_difference}</td>
+            <td className="pts">{row.points}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
 export default function GroupCard({ group }: { group: Group }) {
   const kickoffFormat = useKickoffFormatter(KICKOFF_OPTS);
   return (
     <article className="group-card" aria-label={`Group ${group.name}`}>
       <h2>Group {group.name}</h2>
-      <table className="standings">
-        <thead>
-          <tr>
-            <th className="pos">#</th>
-            <th className="team">Team</th>
-            <th>P</th>
-            <th>W</th>
-            <th>D</th>
-            <th>L</th>
-            <th>GD</th>
-            <th className="pts">Pts</th>
-          </tr>
-        </thead>
-        <tbody>
-          {group.standings.map((row) => (
-            <tr key={row.team.id} className={row.position <= 2 ? "qualified" : ""}>
-              <td className="pos">{row.position}</td>
-              <td className="team">
-                {row.team.crest_url && <img src={row.team.crest_url} alt="" className="crest-sm" />}
-                <span className="team-name">{row.team.name}</span>
-              </td>
-              <td>{row.played}</td>
-              <td>{row.won}</td>
-              <td>{row.drawn}</td>
-              <td>{row.lost}</td>
-              <td>{row.goal_difference > 0 ? `+${row.goal_difference}` : row.goal_difference}</td>
-              <td className="pts">{row.points}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+      <StandingsTable standings={group.standings} rowClass={(row) => (row.position <= 2 ? "qualified" : "")} />
       <ul className="match-list">
         {group.matches.map((match) => (
           <MatchRow key={match.id} match={match} kickoffFormat={kickoffFormat} />

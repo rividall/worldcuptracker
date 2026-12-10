@@ -1,0 +1,10 @@
+{
+  "slug": "worldcup2026",
+  "name": "World Cup 2026",
+  "source": "https://worldcup.buenalynch.com/api/v1",
+  "taken_at": "2026-12-10T13:49:49+00:00",
+  "matches_total": 104,
+  "matches_finished": 104,
+  "teams": 48,
+  "champion": "Spain"
+}

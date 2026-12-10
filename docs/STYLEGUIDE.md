@@ -1,4 +1,4 @@
-# worldcup -- Style Guide & Cheatsheet
+# futbol -- Style Guide & Cheatsheet
 
 Use this to replicate the project's visual language across all UI work.
 

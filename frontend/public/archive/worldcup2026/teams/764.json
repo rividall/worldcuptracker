@@ -1,0 +1,189 @@
+{
+  "team": {
+    "id": 764,
+    "name": "Brazil",
+    "tla": "BRA",
+    "crest_url": "/archive/worldcup2026/crests/764.svg"
+  },
+  "group_name": "C",
+  "standing": {
+    "position": 1,
+    "team": {
+      "id": 764,
+      "name": "Brazil",
+      "tla": "BRA",
+      "crest_url": "/archive/worldcup2026/crests/764.svg"
+    },
+    "played": 3,
+    "won": 2,
+    "drawn": 1,
+    "lost": 0,
+    "goals_for": 7,
+    "goals_against": 1,
+    "goal_difference": 6,
+    "points": 7
+  },
+  "matches": [
+    {
+      "id": 537339,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-13T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 764,
+        "name": "Brazil",
+        "tla": "BRA",
+        "crest_url": "/archive/worldcup2026/crests/764.svg"
+      },
+      "away_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537341,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-20T00:30:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 764,
+        "name": "Brazil",
+        "tla": "BRA",
+        "crest_url": "/archive/worldcup2026/crests/764.svg"
+      },
+      "away_team": {
+        "id": 836,
+        "name": "Haiti",
+        "tla": "HAI",
+        "crest_url": "/archive/worldcup2026/crests/haiti.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 764
+    },
+    {
+      "id": 537343,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-24T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8873,
+        "name": "Scotland",
+        "tla": "SCO",
+        "crest_url": "/archive/worldcup2026/crests/814.svg"
+      },
+      "away_team": {
+        "id": 764,
+        "name": "Brazil",
+        "tla": "BRA",
+        "crest_url": "/archive/worldcup2026/crests/764.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 764
+    },
+    {
+      "id": 537423,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-29T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 764,
+        "name": "Brazil",
+        "tla": "BRA",
+        "crest_url": "/archive/worldcup2026/crests/764.svg"
+      },
+      "away_team": {
+        "id": 766,
+        "name": "Japan",
+        "tla": "JPN",
+        "crest_url": "/archive/worldcup2026/crests/766.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 764
+    },
+    {
+      "id": 537377,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-05T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 764,
+        "name": "Brazil",
+        "tla": "BRA",
+        "crest_url": "/archive/worldcup2026/crests/764.svg"
+      },
+      "away_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8872
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 1556,
+      "player_name": "Vinicius Junior",
+      "nationality": "Brazil",
+      "team_id": 764,
+      "team_tla": "BRA",
+      "team_crest": "/archive/worldcup2026/crests/764.svg",
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 5
+    },
+    {
+      "player_id": 30842,
+      "player_name": "Matheus Cunha",
+      "nationality": "Brazil",
+      "team_id": 764,
+      "team_tla": "BRA",
+      "team_crest": "/archive/worldcup2026/crests/764.svg",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 5
+    }
+  ]
+}

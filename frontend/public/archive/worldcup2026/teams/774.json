@@ -1,0 +1,150 @@
+{
+  "team": {
+    "id": 774,
+    "name": "South Africa",
+    "tla": "RSA",
+    "crest_url": "/archive/worldcup2026/crests/9396.svg"
+  },
+  "group_name": "A",
+  "standing": {
+    "position": 2,
+    "team": {
+      "id": 774,
+      "name": "South Africa",
+      "tla": "RSA",
+      "crest_url": "/archive/worldcup2026/crests/9396.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 1,
+    "lost": 1,
+    "goals_for": 2,
+    "goals_against": 3,
+    "goal_difference": -1,
+    "points": 4
+  },
+  "matches": [
+    {
+      "id": 537327,
+      "stage": "GROUP_STAGE",
+      "group_name": "A",
+      "utc_date": "2026-06-11T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 769,
+        "name": "Mexico",
+        "tla": "MEX",
+        "crest_url": "/archive/worldcup2026/crests/769.svg"
+      },
+      "away_team": {
+        "id": 774,
+        "name": "South Africa",
+        "tla": "RSA",
+        "crest_url": "/archive/worldcup2026/crests/9396.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 769
+    },
+    {
+      "id": 537329,
+      "stage": "GROUP_STAGE",
+      "group_name": "A",
+      "utc_date": "2026-06-18T16:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 798,
+        "name": "Czechia",
+        "tla": "CZE",
+        "crest_url": "/archive/worldcup2026/crests/798.svg"
+      },
+      "away_team": {
+        "id": 774,
+        "name": "South Africa",
+        "tla": "RSA",
+        "crest_url": "/archive/worldcup2026/crests/9396.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537332,
+      "stage": "GROUP_STAGE",
+      "group_name": "A",
+      "utc_date": "2026-06-25T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 774,
+        "name": "South Africa",
+        "tla": "RSA",
+        "crest_url": "/archive/worldcup2026/crests/9396.svg"
+      },
+      "away_team": {
+        "id": 772,
+        "name": "South Korea",
+        "tla": "KOR",
+        "crest_url": "/archive/worldcup2026/crests/772.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 774
+    },
+    {
+      "id": 537417,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-28T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 774,
+        "name": "South Africa",
+        "tla": "RSA",
+        "crest_url": "/archive/worldcup2026/crests/9396.svg"
+      },
+      "away_team": {
+        "id": 828,
+        "name": "Canada",
+        "tla": "CAN",
+        "crest_url": "/archive/worldcup2026/crests/canada.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 828
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 34012,
+      "player_name": "Teboho Mokoena",
+      "nationality": "South Africa",
+      "team_id": 774,
+      "team_tla": "RSA",
+      "team_crest": "/archive/worldcup2026/crests/9396.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": 1,
+      "played_matches": 3
+    }
+  ]
+}

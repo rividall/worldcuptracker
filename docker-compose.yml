@@ -1,5 +1,5 @@
 # Run: sudo docker compose up --build
-# Dev: sudo docker compose up
+# Dev: make dev (db + backend here, frontend in Vite; see docker-compose.dev.yml)
 
 services:
   db:
@@ -42,7 +42,8 @@ services:
       ALLOWED_ORIGINS: ${ALLOWED_ORIGINS}
       UPLOAD_DIR: /app/uploads
       FOOTBALL_DATA_API_KEY: ${FOOTBALL_DATA_API_KEY}
-      FOOTBALL_DATA_COMPETITION: ${FOOTBALL_DATA_COMPETITION:-WC}
+      FOOTBALL_DATA_COMPETITION: ${FOOTBALL_DATA_COMPETITION:-CL}
+      FOOTBALL_DATA_SEASON: ${FOOTBALL_DATA_SEASON:-}
       FETCH_INTERVAL_MINUTES: ${FETCH_INTERVAL_MINUTES:-60}
       LIVE_FETCH_INTERVAL_MINUTES: ${LIVE_FETCH_INTERVAL_MINUTES:-2}
     volumes:

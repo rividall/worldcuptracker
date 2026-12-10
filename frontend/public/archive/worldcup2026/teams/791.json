@@ -1,0 +1,137 @@
+{
+  "team": {
+    "id": 791,
+    "name": "Ecuador",
+    "tla": "ECU",
+    "crest_url": "/archive/worldcup2026/crests/791.svg"
+  },
+  "group_name": "E",
+  "standing": {
+    "position": 3,
+    "team": {
+      "id": 791,
+      "name": "Ecuador",
+      "tla": "ECU",
+      "crest_url": "/archive/worldcup2026/crests/791.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 1,
+    "lost": 1,
+    "goals_for": 2,
+    "goals_against": 2,
+    "goal_difference": 0,
+    "points": 4
+  },
+  "matches": [
+    {
+      "id": 537352,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-14T23:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 1935,
+        "name": "Ivory Coast",
+        "tla": "CIV",
+        "crest_url": "/archive/worldcup2026/crests/787.svg"
+      },
+      "away_team": {
+        "id": 791,
+        "name": "Ecuador",
+        "tla": "ECU",
+        "crest_url": "/archive/worldcup2026/crests/791.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 1935
+    },
+    {
+      "id": 537354,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-21T00:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 791,
+        "name": "Ecuador",
+        "tla": "ECU",
+        "crest_url": "/archive/worldcup2026/crests/791.svg"
+      },
+      "away_team": {
+        "id": 9460,
+        "name": "Curaçao",
+        "tla": "CUW",
+        "crest_url": "/archive/worldcup2026/crests/curacao.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537355,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-25T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 791,
+        "name": "Ecuador",
+        "tla": "ECU",
+        "crest_url": "/archive/worldcup2026/crests/791.svg"
+      },
+      "away_team": {
+        "id": 759,
+        "name": "Germany",
+        "tla": "GER",
+        "crest_url": "/archive/worldcup2026/crests/759.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 791
+    },
+    {
+      "id": 537425,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-01T02:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 769,
+        "name": "Mexico",
+        "tla": "MEX",
+        "crest_url": "/archive/worldcup2026/crests/769.svg"
+      },
+      "away_team": {
+        "id": 791,
+        "name": "Ecuador",
+        "tla": "ECU",
+        "crest_url": "/archive/worldcup2026/crests/791.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 769
+    }
+  ],
+  "scorers": []
+}

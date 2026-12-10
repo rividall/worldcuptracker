@@ -1,0 +1,228 @@
+{
+  "team": {
+    "id": 815,
+    "name": "Morocco",
+    "tla": "MAR",
+    "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+  },
+  "group_name": "C",
+  "standing": {
+    "position": 2,
+    "team": {
+      "id": 815,
+      "name": "Morocco",
+      "tla": "MAR",
+      "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+    },
+    "played": 3,
+    "won": 2,
+    "drawn": 1,
+    "lost": 0,
+    "goals_for": 6,
+    "goals_against": 3,
+    "goal_difference": 3,
+    "points": 7
+  },
+  "matches": [
+    {
+      "id": 537339,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-13T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 764,
+        "name": "Brazil",
+        "tla": "BRA",
+        "crest_url": "/archive/worldcup2026/crests/764.svg"
+      },
+      "away_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537342,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-19T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8873,
+        "name": "Scotland",
+        "tla": "SCO",
+        "crest_url": "/archive/worldcup2026/crests/814.svg"
+      },
+      "away_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 815
+    },
+    {
+      "id": 537344,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-24T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "away_team": {
+        "id": 836,
+        "name": "Haiti",
+        "tla": "HAI",
+        "crest_url": "/archive/worldcup2026/crests/haiti.svg"
+      },
+      "score": {
+        "home": 4,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 815
+    },
+    {
+      "id": 537418,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-30T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8601,
+        "name": "Netherlands",
+        "tla": "NED",
+        "crest_url": "/archive/worldcup2026/crests/8601.svg"
+      },
+      "away_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": 2,
+        "penalties_away": 3,
+        "duration": "PENALTY_SHOOTOUT"
+      },
+      "winner_team_id": 815
+    },
+    {
+      "id": 537376,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-04T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 828,
+        "name": "Canada",
+        "tla": "CAN",
+        "crest_url": "/archive/worldcup2026/crests/canada.svg"
+      },
+      "away_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 815
+    },
+    {
+      "id": 537383,
+      "stage": "QUARTER_FINALS",
+      "group_name": null,
+      "utc_date": "2026-07-09T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 130173,
+      "player_name": "Ismael Saibari",
+      "nationality": "Morocco",
+      "team_id": 815,
+      "team_tla": "MAR",
+      "team_crest": "/archive/worldcup2026/crests/morocco.svg",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 6
+    },
+    {
+      "player_id": 130502,
+      "player_name": "Soufiane Rahimi",
+      "nationality": "Morocco",
+      "team_id": 815,
+      "team_tla": "MAR",
+      "team_crest": "/archive/worldcup2026/crests/morocco.svg",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 6
+    },
+    {
+      "player_id": 122511,
+      "player_name": "Azzedine Ounahi",
+      "nationality": "Morocco",
+      "team_id": 815,
+      "team_tla": "MAR",
+      "team_crest": "/archive/worldcup2026/crests/morocco.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 6
+    }
+  ]
+}

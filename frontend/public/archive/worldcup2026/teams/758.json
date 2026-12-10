@@ -1,0 +1,123 @@
+{
+  "team": {
+    "id": 758,
+    "name": "Uruguay",
+    "tla": "URU",
+    "crest_url": "/archive/worldcup2026/crests/758.svg"
+  },
+  "group_name": "H",
+  "standing": {
+    "position": 3,
+    "team": {
+      "id": 758,
+      "name": "Uruguay",
+      "tla": "URU",
+      "crest_url": "/archive/worldcup2026/crests/758.svg"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 2,
+    "lost": 1,
+    "goals_for": 3,
+    "goals_against": 4,
+    "goal_difference": -1,
+    "points": 2
+  },
+  "matches": [
+    {
+      "id": 537370,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-15T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 801,
+        "name": "Saudi Arabia",
+        "tla": "KSA",
+        "crest_url": "/archive/worldcup2026/crests/saudi_arabia.svg"
+      },
+      "away_team": {
+        "id": 758,
+        "name": "Uruguay",
+        "tla": "URU",
+        "crest_url": "/archive/worldcup2026/crests/758.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537372,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-21T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 758,
+        "name": "Uruguay",
+        "tla": "URU",
+        "crest_url": "/archive/worldcup2026/crests/758.svg"
+      },
+      "away_team": {
+        "id": 1930,
+        "name": "Cape Verde Islands",
+        "tla": "CPV",
+        "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537373,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-27T00:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 758,
+        "name": "Uruguay",
+        "tla": "URU",
+        "crest_url": "/archive/worldcup2026/crests/758.svg"
+      },
+      "away_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 760
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 28770,
+      "player_name": "Maximiliano Araújo",
+      "nationality": "Uruguay",
+      "team_id": 758,
+      "team_tla": "URU",
+      "team_crest": "/archive/worldcup2026/crests/758.svg",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 3
+    }
+  ]
+}

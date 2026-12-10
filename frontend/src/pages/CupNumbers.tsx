@@ -1,7 +1,7 @@
 import type { Scorer, StatMatch, StatTeam } from "@/api/types";
-import { getCupNumbers } from "@/api/worldcup";
 import Stat from "@/components/Stat";
 import { usePolling } from "@/hooks/usePolling";
+import { useApi } from "@/lib/competition";
 
 const POLL_MS = 15 * 60 * 1000;
 
@@ -91,6 +91,7 @@ function Leaderboard({
 }
 
 export default function CupNumbers() {
+  const { getCupNumbers } = useApi();
   const { data, error, loading } = usePolling(getCupNumbers, POLL_MS);
 
   if (loading) return <p className="state-msg">Loading numbers…</p>;

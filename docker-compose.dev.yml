@@ -1,0 +1,9 @@
+# Local development overlay, used only by `make dev`. Never used on the server.
+#
+# Publishes the backend on localhost:${BACKEND_PORT} (8006) so the Vite dev
+# server (http://localhost:5173) can proxy /api to it (see frontend/vite.config.ts).
+# Bound to 127.0.0.1, so it is reachable from this machine only.
+services:
+  backend:
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-8006}:8000"

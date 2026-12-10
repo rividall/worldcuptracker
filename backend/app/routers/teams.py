@@ -4,8 +4,9 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.database import get_db
 from app.models import GroupStanding, Match, Scorer, Team
-from app.routers._serializers import match_out, scorer_out, team_out
+from app.routers._serializers import match_out, scorer_out, team_out, tie_out
 from app.schemas import StandingOut, TeamDetailOut, TeamListItemOut
+from app.services.ties import build_ties
 
 router = APIRouter(prefix="/api/v1/teams", tags=["teams"])
 
@@ -84,4 +85,8 @@ async def team_detail(team_id: int, db: AsyncSession = Depends(get_db)) -> TeamD
         standing=standing,
         matches=[match_out(m, teams) for m in matches],
         scorers=[scorer_out(s, teams) for s in scorer_rows],
+        ties=[
+            tie_out(t, teams)
+            for t in build_ties([m for m in matches if m.stage not in ("GROUP_STAGE", "LEAGUE_STAGE")])
+        ],
     )

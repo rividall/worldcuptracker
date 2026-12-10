@@ -1,0 +1,174 @@
+{
+  "team": {
+    "id": 766,
+    "name": "Japan",
+    "tla": "JPN",
+    "crest_url": "/archive/worldcup2026/crests/766.svg"
+  },
+  "group_name": "F",
+  "standing": {
+    "position": 2,
+    "team": {
+      "id": 766,
+      "name": "Japan",
+      "tla": "JPN",
+      "crest_url": "/archive/worldcup2026/crests/766.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 2,
+    "lost": 0,
+    "goals_for": 7,
+    "goals_against": 3,
+    "goal_difference": 4,
+    "points": 5
+  },
+  "matches": [
+    {
+      "id": 537357,
+      "stage": "GROUP_STAGE",
+      "group_name": "F",
+      "utc_date": "2026-06-14T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8601,
+        "name": "Netherlands",
+        "tla": "NED",
+        "crest_url": "/archive/worldcup2026/crests/8601.svg"
+      },
+      "away_team": {
+        "id": 766,
+        "name": "Japan",
+        "tla": "JPN",
+        "crest_url": "/archive/worldcup2026/crests/766.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537360,
+      "stage": "GROUP_STAGE",
+      "group_name": "F",
+      "utc_date": "2026-06-21T04:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 802,
+        "name": "Tunisia",
+        "tla": "TUN",
+        "crest_url": "/archive/worldcup2026/crests/tunisia.svg"
+      },
+      "away_team": {
+        "id": 766,
+        "name": "Japan",
+        "tla": "JPN",
+        "crest_url": "/archive/worldcup2026/crests/766.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 4,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 766
+    },
+    {
+      "id": 537362,
+      "stage": "GROUP_STAGE",
+      "group_name": "F",
+      "utc_date": "2026-06-25T23:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 766,
+        "name": "Japan",
+        "tla": "JPN",
+        "crest_url": "/archive/worldcup2026/crests/766.svg"
+      },
+      "away_team": {
+        "id": 792,
+        "name": "Sweden",
+        "tla": "SWE",
+        "crest_url": "/archive/worldcup2026/crests/792.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537423,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-29T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 764,
+        "name": "Brazil",
+        "tla": "BRA",
+        "crest_url": "/archive/worldcup2026/crests/764.svg"
+      },
+      "away_team": {
+        "id": 766,
+        "name": "Japan",
+        "tla": "JPN",
+        "crest_url": "/archive/worldcup2026/crests/766.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 764
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 119460,
+      "player_name": "Ayase Ueda",
+      "nationality": "Japan",
+      "team_id": 766,
+      "team_tla": "JPN",
+      "team_crest": "/archive/worldcup2026/crests/766.svg",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 6716,
+      "player_name": "Daichi Kamada",
+      "nationality": "Japan",
+      "team_id": 766,
+      "team_tla": "JPN",
+      "team_crest": "/archive/worldcup2026/crests/766.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 48595,
+      "player_name": "Keito Nakamura",
+      "nationality": "Japan",
+      "team_id": 766,
+      "team_tla": "JPN",
+      "team_crest": "/archive/worldcup2026/crests/766.svg",
+      "goals": 1,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 4
+    }
+  ]
+}

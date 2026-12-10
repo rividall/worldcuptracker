@@ -1,0 +1,150 @@
+{
+  "team": {
+    "id": 763,
+    "name": "Ghana",
+    "tla": "GHA",
+    "crest_url": "/archive/worldcup2026/crests/ghana.svg"
+  },
+  "group_name": "L",
+  "standing": {
+    "position": 3,
+    "team": {
+      "id": 763,
+      "name": "Ghana",
+      "tla": "GHA",
+      "crest_url": "/archive/worldcup2026/crests/ghana.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 1,
+    "lost": 1,
+    "goals_for": 2,
+    "goals_against": 2,
+    "goal_difference": 0,
+    "points": 4
+  },
+  "matches": [
+    {
+      "id": 537410,
+      "stage": "GROUP_STAGE",
+      "group_name": "L",
+      "utc_date": "2026-06-17T23:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 763,
+        "name": "Ghana",
+        "tla": "GHA",
+        "crest_url": "/archive/worldcup2026/crests/ghana.svg"
+      },
+      "away_team": {
+        "id": 1836,
+        "name": "Panama",
+        "tla": "PAN",
+        "crest_url": "/archive/worldcup2026/crests/panama.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 763
+    },
+    {
+      "id": 537411,
+      "stage": "GROUP_STAGE",
+      "group_name": "L",
+      "utc_date": "2026-06-23T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 770,
+        "name": "England",
+        "tla": "ENG",
+        "crest_url": "/archive/worldcup2026/crests/770.svg"
+      },
+      "away_team": {
+        "id": 763,
+        "name": "Ghana",
+        "tla": "GHA",
+        "crest_url": "/archive/worldcup2026/crests/ghana.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537414,
+      "stage": "GROUP_STAGE",
+      "group_name": "L",
+      "utc_date": "2026-06-27T21:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 799,
+        "name": "Croatia",
+        "tla": "CRO",
+        "crest_url": "/archive/worldcup2026/crests/799.svg"
+      },
+      "away_team": {
+        "id": 763,
+        "name": "Ghana",
+        "tla": "GHA",
+        "crest_url": "/archive/worldcup2026/crests/ghana.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 799
+    },
+    {
+      "id": 537430,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-04T01:30:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 818,
+        "name": "Colombia",
+        "tla": "COL",
+        "crest_url": "/archive/worldcup2026/crests/818.svg"
+      },
+      "away_team": {
+        "id": 763,
+        "name": "Ghana",
+        "tla": "GHA",
+        "crest_url": "/archive/worldcup2026/crests/ghana.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 818
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 262187,
+      "player_name": "Caleb Yirenkyi",
+      "nationality": "Ghana",
+      "team_id": 763,
+      "team_tla": "GHA",
+      "team_crest": "/archive/worldcup2026/crests/ghana.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    }
+  ]
+}

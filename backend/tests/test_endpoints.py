@@ -90,7 +90,9 @@ async def test_bracket(client):
     assert response.status_code == 200
     bracket = response.json()
     stages = [r["stage"] for r in bracket["rounds"]]
-    assert stages == ["LAST_32", "LAST_16", "QUARTER_FINALS", "SEMI_FINALS", "FINAL"]
+    # The tree starts at the earliest knockout stage present in the data (the
+    # seed only has a semi + the final; the real World Cup lists LAST_32 on).
+    assert stages == ["SEMI_FINALS", "FINAL"]
     final_round = bracket["rounds"][-1]
     assert final_round["matches"][0]["position"] == 0
     semi = bracket["rounds"][-2]["matches"][0]

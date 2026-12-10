@@ -1,5 +1,5 @@
-import { getLastSync } from "@/api/worldcup";
 import { usePolling } from "@/hooks/usePolling";
+import { useApi, useCompetition } from "@/lib/competition";
 
 function relativeTime(iso: string): string {
   const minutes = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
@@ -9,7 +9,8 @@ function relativeTime(iso: string): string {
   return `${hours} h ago`;
 }
 
-export default function SyncStatus() {
+function LiveSyncStatus() {
+  const { getLastSync } = useApi();
   const { data } = usePolling(getLastSync, 60_000);
 
   if (!data || !data.last_sync_at) return null;
@@ -19,4 +20,11 @@ export default function SyncStatus() {
       Updated {relativeTime(data.last_sync_at)}
     </span>
   );
+}
+
+export default function SyncStatus() {
+  // Archived competitions are frozen: say so instead of "updated N h ago".
+  if (useCompetition().archived)
+    return <span className="sync-status archived">Archive · final results</span>;
+  return <LiveSyncStatus />;
 }

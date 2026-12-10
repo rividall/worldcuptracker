@@ -1,0 +1,110 @@
+{
+  "team": {
+    "id": 836,
+    "name": "Haiti",
+    "tla": "HAI",
+    "crest_url": "/archive/worldcup2026/crests/haiti.svg"
+  },
+  "group_name": "C",
+  "standing": {
+    "position": 4,
+    "team": {
+      "id": 836,
+      "name": "Haiti",
+      "tla": "HAI",
+      "crest_url": "/archive/worldcup2026/crests/haiti.svg"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 0,
+    "lost": 3,
+    "goals_for": 2,
+    "goals_against": 8,
+    "goal_difference": -6,
+    "points": 0
+  },
+  "matches": [
+    {
+      "id": 537340,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-14T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 836,
+        "name": "Haiti",
+        "tla": "HAI",
+        "crest_url": "/archive/worldcup2026/crests/haiti.svg"
+      },
+      "away_team": {
+        "id": 8873,
+        "name": "Scotland",
+        "tla": "SCO",
+        "crest_url": "/archive/worldcup2026/crests/814.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8873
+    },
+    {
+      "id": 537341,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-20T00:30:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 764,
+        "name": "Brazil",
+        "tla": "BRA",
+        "crest_url": "/archive/worldcup2026/crests/764.svg"
+      },
+      "away_team": {
+        "id": 836,
+        "name": "Haiti",
+        "tla": "HAI",
+        "crest_url": "/archive/worldcup2026/crests/haiti.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 764
+    },
+    {
+      "id": 537344,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-24T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "away_team": {
+        "id": 836,
+        "name": "Haiti",
+        "tla": "HAI",
+        "crest_url": "/archive/worldcup2026/crests/haiti.svg"
+      },
+      "score": {
+        "home": 4,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 815
+    }
+  ],
+  "scorers": []
+}

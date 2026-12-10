@@ -1,0 +1,464 @@
+{
+  "totals": {
+    "goals": 308,
+    "matches_played": 104,
+    "matches_total": 104,
+    "goals_per_match": 2.96,
+    "shootouts": 4,
+    "extra_time": 5,
+    "clean_sheets": 55
+  },
+  "top_scorers": [
+    {
+      "player_id": 3374,
+      "player_name": "Kylian Mbappé",
+      "nationality": "France",
+      "team_id": 773,
+      "team_tla": "FRA",
+      "team_crest": "/archive/worldcup2026/crests/773.svg",
+      "goals": 10,
+      "assists": 4,
+      "penalties": 1,
+      "played_matches": 8
+    },
+    {
+      "player_id": 3218,
+      "player_name": "Lionel Messi",
+      "nationality": "Argentina",
+      "team_id": 762,
+      "team_tla": "ARG",
+      "team_crest": "/archive/worldcup2026/crests/762.png",
+      "goals": 8,
+      "assists": 4,
+      "penalties": null,
+      "played_matches": 8
+    },
+    {
+      "player_id": 125010,
+      "player_name": "Jude Bellingham",
+      "nationality": "England",
+      "team_id": 770,
+      "team_tla": "ENG",
+      "team_crest": "/archive/worldcup2026/crests/770.svg",
+      "goals": 7,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 8
+    },
+    {
+      "player_id": 38101,
+      "player_name": "Erling Haaland",
+      "nationality": "Norway",
+      "team_id": 8872,
+      "team_tla": "NOR",
+      "team_crest": "/archive/worldcup2026/crests/813.svg",
+      "goals": 7,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 6
+    },
+    {
+      "player_id": 3373,
+      "player_name": "Ousmane Dembélé",
+      "nationality": "France",
+      "team_id": 773,
+      "team_tla": "FRA",
+      "team_crest": "/archive/worldcup2026/crests/773.svg",
+      "goals": 6,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 8
+    },
+    {
+      "player_id": 8004,
+      "player_name": "Harry Kane",
+      "nationality": "England",
+      "team_id": 770,
+      "team_tla": "ENG",
+      "team_crest": "/archive/worldcup2026/crests/770.svg",
+      "goals": 6,
+      "assists": 1,
+      "penalties": 2,
+      "played_matches": 8
+    },
+    {
+      "player_id": 180137,
+      "player_name": "Mikel Oyarzabal",
+      "nationality": "Spain",
+      "team_id": 760,
+      "team_tla": "ESP",
+      "team_crest": "/archive/worldcup2026/crests/760.svg",
+      "goals": 5,
+      "assists": 1,
+      "penalties": 1,
+      "played_matches": 8
+    },
+    {
+      "player_id": 1556,
+      "player_name": "Vinicius Junior",
+      "nationality": "Brazil",
+      "team_id": 764,
+      "team_tla": "BRA",
+      "team_crest": "/archive/worldcup2026/crests/764.svg",
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 5
+    },
+    {
+      "player_id": 39237,
+      "player_name": "Julián Quiñones",
+      "nationality": "Colombia",
+      "team_id": 769,
+      "team_tla": "MEX",
+      "team_crest": "/archive/worldcup2026/crests/769.svg",
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 5
+    },
+    {
+      "player_id": 3638,
+      "player_name": "Ismaïla Sarr",
+      "nationality": "Senegal",
+      "team_id": 804,
+      "team_tla": "SEN",
+      "team_crest": "/archive/worldcup2026/crests/senegal.svg",
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 99813,
+      "player_name": "Bukayo Saka",
+      "nationality": "England",
+      "team_id": 770,
+      "team_tla": "ENG",
+      "team_crest": "/archive/worldcup2026/crests/770.svg",
+      "goals": 3,
+      "assists": 3,
+      "penalties": 1,
+      "played_matches": 8
+    },
+    {
+      "player_id": 212309,
+      "player_name": "Johan Manzambi",
+      "nationality": "Switzerland",
+      "team_id": 788,
+      "team_tla": "SUI",
+      "team_crest": "/archive/worldcup2026/crests/788.svg",
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 6928,
+      "player_name": "Deniz Undav",
+      "nationality": "Germany",
+      "team_id": 759,
+      "team_tla": "GER",
+      "team_crest": "/archive/worldcup2026/crests/759.svg",
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 172762,
+      "player_name": "Bradley Barcola",
+      "nationality": "France",
+      "team_id": 773,
+      "team_tla": "FRA",
+      "team_crest": "/archive/worldcup2026/crests/773.svg",
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 8
+    },
+    {
+      "player_id": 7459,
+      "player_name": "Cody Gakpo",
+      "nationality": "Netherlands",
+      "team_id": 8601,
+      "team_tla": "NED",
+      "team_crest": "/archive/worldcup2026/crests/8601.svg",
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 4
+    }
+  ],
+  "top_assisters": [
+    {
+      "player_id": 3374,
+      "player_name": "Kylian Mbappé",
+      "nationality": "France",
+      "team_id": 773,
+      "team_tla": "FRA",
+      "team_crest": "/archive/worldcup2026/crests/773.svg",
+      "goals": 10,
+      "assists": 4,
+      "penalties": 1,
+      "played_matches": 8
+    },
+    {
+      "player_id": 3218,
+      "player_name": "Lionel Messi",
+      "nationality": "Argentina",
+      "team_id": 762,
+      "team_tla": "ARG",
+      "team_crest": "/archive/worldcup2026/crests/762.png",
+      "goals": 8,
+      "assists": 4,
+      "penalties": null,
+      "played_matches": 8
+    },
+    {
+      "player_id": 99813,
+      "player_name": "Bukayo Saka",
+      "nationality": "England",
+      "team_id": 770,
+      "team_tla": "ENG",
+      "team_crest": "/archive/worldcup2026/crests/770.svg",
+      "goals": 3,
+      "assists": 3,
+      "penalties": 1,
+      "played_matches": 8
+    },
+    {
+      "player_id": 6486,
+      "player_name": "Alexander Isak",
+      "nationality": "Sweden",
+      "team_id": 792,
+      "team_tla": "SWE",
+      "team_crest": "/archive/worldcup2026/crests/792.svg",
+      "goals": 1,
+      "assists": 3,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 3373,
+      "player_name": "Ousmane Dembélé",
+      "nationality": "France",
+      "team_id": 773,
+      "team_tla": "FRA",
+      "team_crest": "/archive/worldcup2026/crests/773.svg",
+      "goals": 6,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 8
+    },
+    {
+      "player_id": 212309,
+      "player_name": "Johan Manzambi",
+      "nationality": "Switzerland",
+      "team_id": 788,
+      "team_tla": "SUI",
+      "team_crest": "/archive/worldcup2026/crests/788.svg",
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 6928,
+      "player_name": "Deniz Undav",
+      "nationality": "Germany",
+      "team_id": 759,
+      "team_tla": "GER",
+      "team_crest": "/archive/worldcup2026/crests/759.svg",
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 3483,
+      "player_name": "Breel Embolo",
+      "nationality": "Switzerland",
+      "team_id": 788,
+      "team_tla": "SUI",
+      "team_crest": "/archive/worldcup2026/crests/788.svg",
+      "goals": 2,
+      "assists": 2,
+      "penalties": 1,
+      "played_matches": 6
+    },
+    {
+      "player_id": 102193,
+      "player_name": "Crysencio Summerville",
+      "nationality": "Netherlands",
+      "team_id": 8601,
+      "team_tla": "NED",
+      "team_crest": "/archive/worldcup2026/crests/8601.svg",
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 8069,
+      "player_name": "Riyad Mahrez",
+      "nationality": "Algeria",
+      "team_id": 778,
+      "team_tla": "ALG",
+      "team_crest": "/archive/worldcup2026/crests/algeria.svg",
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 8984,
+      "player_name": "Leandro Trossard",
+      "nationality": "Belgium",
+      "team_id": 805,
+      "team_tla": "BEL",
+      "team_crest": "/archive/worldcup2026/crests/805.svg",
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 6
+    },
+    {
+      "player_id": 8279,
+      "player_name": "Viktor Gyökeres",
+      "nationality": "Sweden",
+      "team_id": 792,
+      "team_tla": "SWE",
+      "team_crest": "/archive/worldcup2026/crests/792.svg",
+      "goals": 1,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 125010,
+      "player_name": "Jude Bellingham",
+      "nationality": "England",
+      "team_id": 770,
+      "team_tla": "ENG",
+      "team_crest": "/archive/worldcup2026/crests/770.svg",
+      "goals": 7,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 8
+    },
+    {
+      "player_id": 8004,
+      "player_name": "Harry Kane",
+      "nationality": "England",
+      "team_id": 770,
+      "team_tla": "ENG",
+      "team_crest": "/archive/worldcup2026/crests/770.svg",
+      "goals": 6,
+      "assists": 1,
+      "penalties": 2,
+      "played_matches": 8
+    },
+    {
+      "player_id": 180137,
+      "player_name": "Mikel Oyarzabal",
+      "nationality": "Spain",
+      "team_id": 760,
+      "team_tla": "ESP",
+      "team_crest": "/archive/worldcup2026/crests/760.svg",
+      "goals": 5,
+      "assists": 1,
+      "penalties": 1,
+      "played_matches": 8
+    }
+  ],
+  "superlatives": {
+    "best_attack": {
+      "team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "value": 20
+    },
+    "best_defense": {
+      "team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "value": 1
+    },
+    "most_clean_sheets": {
+      "team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "value": 7
+    },
+    "biggest_win": {
+      "match": {
+        "id": 537351,
+        "stage": "GROUP_STAGE",
+        "group_name": "E",
+        "utc_date": "2026-06-14T17:00:00Z",
+        "status": "FINISHED",
+        "home_team": {
+          "id": 759,
+          "name": "Germany",
+          "tla": "GER",
+          "crest_url": "/archive/worldcup2026/crests/759.svg"
+        },
+        "away_team": {
+          "id": 9460,
+          "name": "Curaçao",
+          "tla": "CUW",
+          "crest_url": "/archive/worldcup2026/crests/curacao.svg"
+        },
+        "score": {
+          "home": 7,
+          "away": 1,
+          "penalties_home": null,
+          "penalties_away": null,
+          "duration": "REGULAR"
+        },
+        "winner_team_id": 759
+      },
+      "value": 6
+    },
+    "highest_scoring": {
+      "match": {
+        "id": 537389,
+        "stage": "THIRD_PLACE",
+        "group_name": null,
+        "utc_date": "2026-07-18T21:00:00Z",
+        "status": "FINISHED",
+        "home_team": {
+          "id": 773,
+          "name": "France",
+          "tla": "FRA",
+          "crest_url": "/archive/worldcup2026/crests/773.svg"
+        },
+        "away_team": {
+          "id": 770,
+          "name": "England",
+          "tla": "ENG",
+          "crest_url": "/archive/worldcup2026/crests/770.svg"
+        },
+        "score": {
+          "home": 4,
+          "away": 6,
+          "penalties_home": null,
+          "penalties_away": null,
+          "duration": "REGULAR"
+        },
+        "winner_team_id": 770
+      },
+      "value": 10
+    }
+  }
+}

@@ -1,20 +1,20 @@
 import { NavLink } from "react-router-dom";
+import { useCompetition } from "@/lib/competition";
+import { tabsFor } from "@/lib/competitions";
 
 export default function TabBar() {
+  const competition = useCompetition();
   return (
     <nav className="tab-bar" aria-label="Tournament phases">
-      <NavLink to="/groups" className={({ isActive }) => (isActive ? "tab active" : "tab")}>
-        Groups
-      </NavLink>
-      <NavLink to="/bracket" className={({ isActive }) => (isActive ? "tab active" : "tab")}>
-        Bracket
-      </NavLink>
-      <NavLink to="/team" className={({ isActive }) => (isActive ? "tab active" : "tab")}>
-        My Team
-      </NavLink>
-      <NavLink to="/numbers" className={({ isActive }) => (isActive ? "tab active" : "tab")}>
-        Cup Numbers
-      </NavLink>
+      {tabsFor(competition).map((tab) => (
+        <NavLink
+          key={tab.path}
+          to={`/${competition.slug}/${tab.path}`}
+          className={({ isActive }) => (isActive ? "tab active" : "tab")}
+        >
+          {tab.label}
+        </NavLink>
+      ))}
     </nav>
   );
 }

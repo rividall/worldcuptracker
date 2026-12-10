@@ -23,6 +23,12 @@ export async function apiGet<T>(path: string): Promise<T> {
   return handleResponse<T>(response);
 }
 
+/** GET an absolute same-origin URL — used for archived competitions' static JSON. */
+export async function fetchJson<T>(url: string): Promise<T> {
+  const response = await fetch(url);
+  return handleResponse<T>(response);
+}
+
 export async function apiPost<T>(path: string, body?: unknown): Promise<T> {
   const response = await fetch(`${BASE_URL}${path}`, {
     method: "POST",

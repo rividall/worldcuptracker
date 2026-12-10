@@ -1,7 +1,11 @@
 """Hourly sync: pull standings + matches from football-data.org, upsert into DB.
 
 Rules (CLAUDE.md): only this service talks to the external API, never request
-handlers. 2 requests per run, well under the 10 req/min free-tier limit.
+handlers. 3 requests per run, well under the 10 req/min free-tier limit.
+
+Mirrors ONE competition (settings.FOOTBALL_DATA_COMPETITION). Switching
+competitions means backing up + resetting the DB first — see the runbook in
+docs/research/competition-archive-deployment.md.
 """
 
 import asyncio
@@ -47,11 +51,19 @@ async def _upsert_team(session: AsyncSession, data: dict, group: str | None = No
     await session.flush()
 
 
+# Name for a standings table the feed leaves unlabelled. football-data labels
+# the current CL table "League phase" but sends `group: null` for finished
+# seasons (seen on CL 2025/26), so fall back on the stage.
+UNLABELLED_TABLE_NAMES = {"LEAGUE_STAGE": "League phase", "REGULAR_SEASON": "League"}
+
+
 async def _sync_standings(session: AsyncSession, payload: dict) -> None:
     await session.execute(delete(GroupStanding))
     for block in payload.get("standings", []):
-        group = normalize_group(block.get("group"))
-        if not group or block.get("type") != "TOTAL":
+        if block.get("type") != "TOTAL":
+            continue  # HOME / AWAY splits
+        group = normalize_group(block.get("group")) or UNLABELLED_TABLE_NAMES.get(block.get("stage"))
+        if not group:
             continue
         for row in block.get("table", []):
             await _upsert_team(session, row.get("team", {}), group=group)
@@ -104,6 +116,7 @@ async def _sync_matches(session: AsyncSession, payload: dict) -> int:
 
         match.stage = data["stage"]
         match.group_name = normalize_group(data.get("group"))
+        match.matchday = data.get("matchday")
         match.utc_date = _parse_dt(data["utcDate"])
         match.status = data["status"]
         match.home_team_id = data.get("homeTeam", {}).get("id")

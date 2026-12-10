@@ -1,4 +1,4 @@
-from app.schemas.worldcup import (  # noqa: F401
+from app.schemas.futbol import (  # noqa: F401
     BracketMatchOut,
     BracketOut,
     CupNumbersOut,
@@ -15,5 +15,6 @@ from app.schemas.worldcup import (  # noqa: F401
     TeamDetailOut,
     TeamListItemOut,
     TeamOut,
+    TieOut,
     TournamentTotalsOut,
 )

@@ -1,0 +1,189 @@
+{
+  "team": {
+    "id": 765,
+    "name": "Portugal",
+    "tla": "POR",
+    "crest_url": "/archive/worldcup2026/crests/765.svg"
+  },
+  "group_name": "K",
+  "standing": {
+    "position": 2,
+    "team": {
+      "id": 765,
+      "name": "Portugal",
+      "tla": "POR",
+      "crest_url": "/archive/worldcup2026/crests/765.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 2,
+    "lost": 0,
+    "goals_for": 6,
+    "goals_against": 1,
+    "goal_difference": 5,
+    "points": 5
+  },
+  "matches": [
+    {
+      "id": 537403,
+      "stage": "GROUP_STAGE",
+      "group_name": "K",
+      "utc_date": "2026-06-17T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 765,
+        "name": "Portugal",
+        "tla": "POR",
+        "crest_url": "/archive/worldcup2026/crests/765.svg"
+      },
+      "away_team": {
+        "id": 1934,
+        "name": "Congo DR",
+        "tla": "COD",
+        "crest_url": "/archive/worldcup2026/crests/congo_dr.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537405,
+      "stage": "GROUP_STAGE",
+      "group_name": "K",
+      "utc_date": "2026-06-23T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 765,
+        "name": "Portugal",
+        "tla": "POR",
+        "crest_url": "/archive/worldcup2026/crests/765.svg"
+      },
+      "away_team": {
+        "id": 8070,
+        "name": "Uzbekistan",
+        "tla": "UZB",
+        "crest_url": "/archive/worldcup2026/crests/8070.png"
+      },
+      "score": {
+        "home": 5,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 765
+    },
+    {
+      "id": 537407,
+      "stage": "GROUP_STAGE",
+      "group_name": "K",
+      "utc_date": "2026-06-27T23:30:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 818,
+        "name": "Colombia",
+        "tla": "COL",
+        "crest_url": "/archive/worldcup2026/crests/818.svg"
+      },
+      "away_team": {
+        "id": 765,
+        "name": "Portugal",
+        "tla": "POR",
+        "crest_url": "/archive/worldcup2026/crests/765.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537419,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-02T23:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 765,
+        "name": "Portugal",
+        "tla": "POR",
+        "crest_url": "/archive/worldcup2026/crests/765.svg"
+      },
+      "away_team": {
+        "id": 799,
+        "name": "Croatia",
+        "tla": "CRO",
+        "crest_url": "/archive/worldcup2026/crests/799.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 765
+    },
+    {
+      "id": 537379,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-06T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 765,
+        "name": "Portugal",
+        "tla": "POR",
+        "crest_url": "/archive/worldcup2026/crests/765.svg"
+      },
+      "away_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 760
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 44,
+      "player_name": "Cristiano Ronaldo",
+      "nationality": "Portugal",
+      "team_id": 765,
+      "team_tla": "POR",
+      "team_crest": "/archive/worldcup2026/crests/765.svg",
+      "goals": 3,
+      "assists": null,
+      "penalties": 1,
+      "played_matches": 5
+    },
+    {
+      "player_id": 190877,
+      "player_name": "Joao Neves",
+      "nationality": "Portugal",
+      "team_id": 765,
+      "team_tla": "POR",
+      "team_crest": "/archive/worldcup2026/crests/765.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 5
+    }
+  ]
+}

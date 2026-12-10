@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { anyLive, IDLE_POLL_MS, LIVE_POLL_MS } from "@/api/types";
-import { getGroups } from "@/api/worldcup";
 import GroupCard from "@/components/GroupCard";
 import { usePolling } from "@/hooks/usePolling";
+import { useApi } from "@/lib/competition";
 
 export default function GroupPhase() {
+  const { getGroups } = useApi();
   const { data: groups, error, loading } = usePolling(getGroups, (data) =>
     data?.some((g) => anyLive(g.matches)) ? LIVE_POLL_MS : IDLE_POLL_MS,
   );

@@ -1,0 +1,186 @@
+{
+  "team": {
+    "id": 8601,
+    "name": "Netherlands",
+    "tla": "NED",
+    "crest_url": "/archive/worldcup2026/crests/8601.svg"
+  },
+  "group_name": "F",
+  "standing": {
+    "position": 1,
+    "team": {
+      "id": 8601,
+      "name": "Netherlands",
+      "tla": "NED",
+      "crest_url": "/archive/worldcup2026/crests/8601.svg"
+    },
+    "played": 3,
+    "won": 2,
+    "drawn": 1,
+    "lost": 0,
+    "goals_for": 10,
+    "goals_against": 4,
+    "goal_difference": 6,
+    "points": 7
+  },
+  "matches": [
+    {
+      "id": 537357,
+      "stage": "GROUP_STAGE",
+      "group_name": "F",
+      "utc_date": "2026-06-14T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8601,
+        "name": "Netherlands",
+        "tla": "NED",
+        "crest_url": "/archive/worldcup2026/crests/8601.svg"
+      },
+      "away_team": {
+        "id": 766,
+        "name": "Japan",
+        "tla": "JPN",
+        "crest_url": "/archive/worldcup2026/crests/766.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537359,
+      "stage": "GROUP_STAGE",
+      "group_name": "F",
+      "utc_date": "2026-06-20T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8601,
+        "name": "Netherlands",
+        "tla": "NED",
+        "crest_url": "/archive/worldcup2026/crests/8601.svg"
+      },
+      "away_team": {
+        "id": 792,
+        "name": "Sweden",
+        "tla": "SWE",
+        "crest_url": "/archive/worldcup2026/crests/792.svg"
+      },
+      "score": {
+        "home": 5,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8601
+    },
+    {
+      "id": 537361,
+      "stage": "GROUP_STAGE",
+      "group_name": "F",
+      "utc_date": "2026-06-25T23:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 802,
+        "name": "Tunisia",
+        "tla": "TUN",
+        "crest_url": "/archive/worldcup2026/crests/tunisia.svg"
+      },
+      "away_team": {
+        "id": 8601,
+        "name": "Netherlands",
+        "tla": "NED",
+        "crest_url": "/archive/worldcup2026/crests/8601.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8601
+    },
+    {
+      "id": 537418,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-30T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8601,
+        "name": "Netherlands",
+        "tla": "NED",
+        "crest_url": "/archive/worldcup2026/crests/8601.svg"
+      },
+      "away_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": 2,
+        "penalties_away": 3,
+        "duration": "PENALTY_SHOOTOUT"
+      },
+      "winner_team_id": 815
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 7459,
+      "player_name": "Cody Gakpo",
+      "nationality": "Netherlands",
+      "team_id": 8601,
+      "team_tla": "NED",
+      "team_crest": "/archive/worldcup2026/crests/8601.svg",
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 97535,
+      "player_name": "Brian Brobbey",
+      "nationality": "Netherlands",
+      "team_id": 8601,
+      "team_tla": "NED",
+      "team_crest": "/archive/worldcup2026/crests/8601.svg",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 102193,
+      "player_name": "Crysencio Summerville",
+      "nationality": "Netherlands",
+      "team_id": 8601,
+      "team_tla": "NED",
+      "team_crest": "/archive/worldcup2026/crests/8601.svg",
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 7869,
+      "player_name": "Virgil van Dijk",
+      "nationality": "Netherlands",
+      "team_id": 8601,
+      "team_tla": "NED",
+      "team_crest": "/archive/worldcup2026/crests/8601.svg",
+      "goals": 1,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 4
+    }
+  ]
+}

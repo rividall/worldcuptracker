@@ -1,4 +1,4 @@
-/* worldcup — dark stadium theme. Tokens per docs/STYLEGUIDE.md */
+/* futbol — dark stadium theme. Tokens per docs/STYLEGUIDE.md */
 
 :root {
   --bg: #111111;
@@ -11,7 +11,6 @@
   --live: #ff453a;
   --green: #30d158;
   --tab-height: 56px;
-  --footer-height: 30px;
 }
 
 * {
@@ -20,40 +19,12 @@
 
 body {
   margin: 0;
-  /* Clear the fixed tab bar (top) and the fixed credit footer (bottom). */
+  /* Clear the fixed tab bar (top). */
   padding-top: var(--tab-height);
-  padding-bottom: var(--footer-height);
   background: var(--bg);
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
-}
-
-.app-footer {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  min-height: var(--footer-height);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-  padding: 4px 12px;
-  background: var(--bg);
-  border-top: 1px solid var(--border);
-  color: var(--text-muted);
-  font-size: 0.7rem;
-  text-align: center;
-  z-index: 5;
-}
-
-.app-footer a {
-  color: var(--gold);
-  text-decoration: none;
-}
-.app-footer a:hover {
-  text-decoration: underline;
 }
 
 /* ---------- Shell ---------- */
@@ -73,6 +44,34 @@ body {
   color: var(--text-strong);
 }
 
+/* Competition menu: the page title is a native <select> (current + archived
+   competitions), styled to read as the h1 with a gold caret. */
+.comp-picker-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23d4af37' stroke-width='2' fill='none'/%3E%3C/svg%3E")
+    no-repeat right 4px center;
+  border: none;
+  border-radius: 8px;
+  padding: 2px 22px 2px 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.comp-picker-select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.comp-picker-select option {
+  background: var(--card);
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
 .app-header-right {
   display: flex;
   align-items: center;
@@ -82,6 +81,10 @@ body {
 .sync-status {
   font-size: 0.75rem;
   color: var(--text-muted);
+}
+
+.sync-status.archived {
+  color: var(--gold);
 }
 
 .tz-picker {
@@ -265,6 +268,51 @@ body {
   font-weight: 700;
 }
 
+/* League phase (UCL) qualification zones: solid gold bar = Round of 16,
+   faded gold = knockout play-offs. */
+.standings tr.zone-direct .pos,
+.standings tr.zone-playoff .pos {
+  font-weight: 700;
+}
+.standings tr.zone-direct .pos {
+  color: var(--gold);
+  box-shadow: inset 3px 0 var(--gold);
+}
+.standings tr.zone-playoff .pos {
+  box-shadow: inset 3px 0 rgba(212, 175, 55, 0.4);
+}
+
+.zone-legend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 12px 0 0;
+  padding: 0;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+.zone-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.zone-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+.zone-swatch.zone-direct {
+  background: var(--gold);
+}
+.zone-swatch.zone-playoff {
+  background: rgba(212, 175, 55, 0.4);
+}
+
+.matchdays {
+  margin-top: 24px;
+}
+
 .crest-sm {
   width: 18px;
   height: 18px;
@@ -440,18 +488,56 @@ body {
   }
 }
 
-.third-place {
+/* Ties outside the radial tree: third place (World Cup), knockout play-offs (UCL). */
+.tie-chips {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tie-chip {
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
-  margin: 16px auto 0;
+  gap: 8px;
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: 10px;
   color: var(--text);
-  padding: 10px 16px;
+  padding: 8px 12px;
   cursor: pointer;
   font-size: 0.85rem;
+  font-family: inherit;
+}
+
+.tie-chip.is-live {
+  border-color: var(--live);
+}
+
+.chip-team {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-muted);
+}
+
+.chip-team.won {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.chip-score {
+  font-weight: 700;
+  color: var(--text-strong);
+  font-variant-numeric: tabular-nums;
+  min-width: 2.2em;
+  text-align: center;
+}
+
+.playoffs {
+  margin-top: 24px;
+  text-align: center;
 }
 
 .stage-label {
@@ -466,7 +552,7 @@ body {
 .match-detail {
   position: fixed;
   left: 50%;
-  bottom: calc(var(--footer-height) + 12px);
+  bottom: calc(12px + env(safe-area-inset-bottom));
   transform: translateX(-50%);
   width: min(92vw, 420px);
   background: var(--card);
@@ -526,6 +612,53 @@ body {
   font-weight: 800;
   color: var(--text-strong);
   font-variant-numeric: tabular-nums;
+}
+
+.detail-agg {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.detail-legs {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+
+.detail-leg {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.8rem;
+}
+
+.detail-leg-label {
+  color: var(--text-muted);
+  min-width: 4.2em;
+}
+
+.detail-leg-match {
+  flex: 1;
+  color: var(--text-strong);
+  font-variant-numeric: tabular-nums;
+}
+
+.detail-leg.is-live .detail-leg-match {
+  color: var(--live);
+}
+
+.detail-leg-time {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  text-align: right;
 }
 
 .detail-note,
@@ -748,6 +881,13 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
+
+.tmatch-leg {
+  display: block;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
 .tmatch-opp {
   display: flex;
   align-items: center;
@@ -875,4 +1015,87 @@ body {
   height: 18px;
   object-fit: contain;
   flex-shrink: 0;
+}
+
+/* ---------- Competitions page ---------- */
+
+.comp-list {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.comp-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.comp-card:hover,
+.comp-card:focus-visible {
+  border-color: var(--gold);
+  outline: none;
+}
+
+.comp-card-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.comp-card h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text-strong);
+}
+
+.comp-dates {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.comp-badge {
+  align-self: flex-start;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+}
+
+.comp-badge.live {
+  color: var(--green);
+}
+
+.comp-badge.archived {
+  color: var(--gold);
+}
+
+.comp-champion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  color: var(--gold);
+  text-align: center;
+}
+
+.comp-champion img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
 }

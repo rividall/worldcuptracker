@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useContext, useEffect, useRef, useState } from "react";
+import { CompetitionContext } from "@/lib/competition";
 
 /**
  * Fetch on mount, then re-fetch every `interval` ms while the tab is visible.
@@ -7,6 +8,9 @@ import { useCallback, useEffect, useRef, useState } from "react";
  * `interval` may be a number, or a function of the latest data — e.g. return a
  * short interval when a match is live and a long one otherwise. When the derived
  * interval changes, the timer resets to the new cadence.
+ *
+ * Archived competitions are frozen snapshots that never change, so inside one
+ * the hook fetches once and never re-polls.
  */
 export function usePolling<T>(
   fetcher: () => Promise<T>,
@@ -15,6 +19,7 @@ export function usePolling<T>(
   const [data, setData] = useState<T | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
+  const archived = useContext(CompetitionContext)?.competition.archived ?? false;
   const fetcherRef = useRef(fetcher);
   fetcherRef.current = fetcher;
 
@@ -34,6 +39,7 @@ export function usePolling<T>(
 
   useEffect(() => {
     refresh();
+    if (archived) return;
     const timer = setInterval(() => {
       if (document.visibilityState === "visible") refresh();
     }, intervalMs);
@@ -45,7 +51,7 @@ export function usePolling<T>(
       clearInterval(timer);
       document.removeEventListener("visibilitychange", onVisible);
     };
-  }, [refresh, intervalMs]);
+  }, [refresh, intervalMs, archived]);
 
   return { data, error, loading, refresh };
 }

@@ -1,0 +1,189 @@
+{
+  "team": {
+    "id": 825,
+    "name": "Egypt",
+    "tla": "EGY",
+    "crest_url": "/archive/worldcup2026/crests/825.svg"
+  },
+  "group_name": "G",
+  "standing": {
+    "position": 2,
+    "team": {
+      "id": 825,
+      "name": "Egypt",
+      "tla": "EGY",
+      "crest_url": "/archive/worldcup2026/crests/825.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 2,
+    "lost": 0,
+    "goals_for": 5,
+    "goals_against": 3,
+    "goal_difference": 2,
+    "points": 5
+  },
+  "matches": [
+    {
+      "id": 537363,
+      "stage": "GROUP_STAGE",
+      "group_name": "G",
+      "utc_date": "2026-06-15T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 805,
+        "name": "Belgium",
+        "tla": "BEL",
+        "crest_url": "/archive/worldcup2026/crests/805.svg"
+      },
+      "away_team": {
+        "id": 825,
+        "name": "Egypt",
+        "tla": "EGY",
+        "crest_url": "/archive/worldcup2026/crests/825.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537366,
+      "stage": "GROUP_STAGE",
+      "group_name": "G",
+      "utc_date": "2026-06-22T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 783,
+        "name": "New Zealand",
+        "tla": "NZL",
+        "crest_url": "/archive/worldcup2026/crests/783.svg"
+      },
+      "away_team": {
+        "id": 825,
+        "name": "Egypt",
+        "tla": "EGY",
+        "crest_url": "/archive/worldcup2026/crests/825.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 825
+    },
+    {
+      "id": 537368,
+      "stage": "GROUP_STAGE",
+      "group_name": "G",
+      "utc_date": "2026-06-27T03:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 825,
+        "name": "Egypt",
+        "tla": "EGY",
+        "crest_url": "/archive/worldcup2026/crests/825.svg"
+      },
+      "away_team": {
+        "id": 840,
+        "name": "Iran",
+        "tla": "IRN",
+        "crest_url": "/archive/worldcup2026/crests/iran.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537428,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-03T18:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 779,
+        "name": "Australia",
+        "tla": "AUS",
+        "crest_url": "/archive/worldcup2026/crests/779.svg"
+      },
+      "away_team": {
+        "id": 825,
+        "name": "Egypt",
+        "tla": "EGY",
+        "crest_url": "/archive/worldcup2026/crests/825.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": 2,
+        "penalties_away": 4,
+        "duration": "PENALTY_SHOOTOUT"
+      },
+      "winner_team_id": 825
+    },
+    {
+      "id": 537381,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-07T16:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "away_team": {
+        "id": 825,
+        "name": "Egypt",
+        "tla": "EGY",
+        "crest_url": "/archive/worldcup2026/crests/825.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 762
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 295848,
+      "player_name": "Mostafa Ziko",
+      "nationality": "Egypt",
+      "team_id": 825,
+      "team_tla": "EGY",
+      "team_crest": "/archive/worldcup2026/crests/825.svg",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 5
+    },
+    {
+      "player_id": 191972,
+      "player_name": "Emam Ashour",
+      "nationality": "Egypt",
+      "team_id": 825,
+      "team_tla": "EGY",
+      "team_crest": "/archive/worldcup2026/crests/825.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 5
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { DEFAULT_TIME_ZONE_ID, TIME_ZONES, kickoffFormatter, zoneForId } from "@/lib/time";
 
-const STORAGE_KEY = "worldcup.timezone";
+const STORAGE_KEY = "futbol.timezone";
 
 type TimeZoneContextValue = {
   zoneId: string;

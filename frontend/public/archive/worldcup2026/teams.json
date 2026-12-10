@@ -1,0 +1,338 @@
+[
+  {
+    "id": 798,
+    "name": "Czechia",
+    "tla": "CZE",
+    "crest_url": "/archive/worldcup2026/crests/798.svg",
+    "group_name": "A"
+  },
+  {
+    "id": 769,
+    "name": "Mexico",
+    "tla": "MEX",
+    "crest_url": "/archive/worldcup2026/crests/769.svg",
+    "group_name": "A"
+  },
+  {
+    "id": 774,
+    "name": "South Africa",
+    "tla": "RSA",
+    "crest_url": "/archive/worldcup2026/crests/9396.svg",
+    "group_name": "A"
+  },
+  {
+    "id": 772,
+    "name": "South Korea",
+    "tla": "KOR",
+    "crest_url": "/archive/worldcup2026/crests/772.png",
+    "group_name": "A"
+  },
+  {
+    "id": 1060,
+    "name": "Bosnia-Herzegovina",
+    "tla": "BIH",
+    "crest_url": "/archive/worldcup2026/crests/bosnia.svg",
+    "group_name": "B"
+  },
+  {
+    "id": 828,
+    "name": "Canada",
+    "tla": "CAN",
+    "crest_url": "/archive/worldcup2026/crests/canada.svg",
+    "group_name": "B"
+  },
+  {
+    "id": 8030,
+    "name": "Qatar",
+    "tla": "QAT",
+    "crest_url": "/archive/worldcup2026/crests/8030.svg",
+    "group_name": "B"
+  },
+  {
+    "id": 788,
+    "name": "Switzerland",
+    "tla": "SUI",
+    "crest_url": "/archive/worldcup2026/crests/788.svg",
+    "group_name": "B"
+  },
+  {
+    "id": 764,
+    "name": "Brazil",
+    "tla": "BRA",
+    "crest_url": "/archive/worldcup2026/crests/764.svg",
+    "group_name": "C"
+  },
+  {
+    "id": 836,
+    "name": "Haiti",
+    "tla": "HAI",
+    "crest_url": "/archive/worldcup2026/crests/haiti.svg",
+    "group_name": "C"
+  },
+  {
+    "id": 815,
+    "name": "Morocco",
+    "tla": "MAR",
+    "crest_url": "/archive/worldcup2026/crests/morocco.svg",
+    "group_name": "C"
+  },
+  {
+    "id": 8873,
+    "name": "Scotland",
+    "tla": "SCO",
+    "crest_url": "/archive/worldcup2026/crests/814.svg",
+    "group_name": "C"
+  },
+  {
+    "id": 779,
+    "name": "Australia",
+    "tla": "AUS",
+    "crest_url": "/archive/worldcup2026/crests/779.svg",
+    "group_name": "D"
+  },
+  {
+    "id": 761,
+    "name": "Paraguay",
+    "tla": "PAR",
+    "crest_url": "/archive/worldcup2026/crests/761.svg",
+    "group_name": "D"
+  },
+  {
+    "id": 803,
+    "name": "Turkey",
+    "tla": "TUR",
+    "crest_url": "/archive/worldcup2026/crests/803.svg",
+    "group_name": "D"
+  },
+  {
+    "id": 771,
+    "name": "United States",
+    "tla": "USA",
+    "crest_url": "/archive/worldcup2026/crests/usa.svg",
+    "group_name": "D"
+  },
+  {
+    "id": 9460,
+    "name": "Curaçao",
+    "tla": "CUW",
+    "crest_url": "/archive/worldcup2026/crests/curacao.svg",
+    "group_name": "E"
+  },
+  {
+    "id": 791,
+    "name": "Ecuador",
+    "tla": "ECU",
+    "crest_url": "/archive/worldcup2026/crests/791.svg",
+    "group_name": "E"
+  },
+  {
+    "id": 759,
+    "name": "Germany",
+    "tla": "GER",
+    "crest_url": "/archive/worldcup2026/crests/759.svg",
+    "group_name": "E"
+  },
+  {
+    "id": 1935,
+    "name": "Ivory Coast",
+    "tla": "CIV",
+    "crest_url": "/archive/worldcup2026/crests/787.svg",
+    "group_name": "E"
+  },
+  {
+    "id": 766,
+    "name": "Japan",
+    "tla": "JPN",
+    "crest_url": "/archive/worldcup2026/crests/766.svg",
+    "group_name": "F"
+  },
+  {
+    "id": 8601,
+    "name": "Netherlands",
+    "tla": "NED",
+    "crest_url": "/archive/worldcup2026/crests/8601.svg",
+    "group_name": "F"
+  },
+  {
+    "id": 792,
+    "name": "Sweden",
+    "tla": "SWE",
+    "crest_url": "/archive/worldcup2026/crests/792.svg",
+    "group_name": "F"
+  },
+  {
+    "id": 802,
+    "name": "Tunisia",
+    "tla": "TUN",
+    "crest_url": "/archive/worldcup2026/crests/tunisia.svg",
+    "group_name": "F"
+  },
+  {
+    "id": 805,
+    "name": "Belgium",
+    "tla": "BEL",
+    "crest_url": "/archive/worldcup2026/crests/805.svg",
+    "group_name": "G"
+  },
+  {
+    "id": 825,
+    "name": "Egypt",
+    "tla": "EGY",
+    "crest_url": "/archive/worldcup2026/crests/825.svg",
+    "group_name": "G"
+  },
+  {
+    "id": 840,
+    "name": "Iran",
+    "tla": "IRN",
+    "crest_url": "/archive/worldcup2026/crests/iran.svg",
+    "group_name": "G"
+  },
+  {
+    "id": 783,
+    "name": "New Zealand",
+    "tla": "NZL",
+    "crest_url": "/archive/worldcup2026/crests/783.svg",
+    "group_name": "G"
+  },
+  {
+    "id": 1930,
+    "name": "Cape Verde Islands",
+    "tla": "CPV",
+    "crest_url": "/archive/worldcup2026/crests/cape_verde.svg",
+    "group_name": "H"
+  },
+  {
+    "id": 801,
+    "name": "Saudi Arabia",
+    "tla": "KSA",
+    "crest_url": "/archive/worldcup2026/crests/saudi_arabia.svg",
+    "group_name": "H"
+  },
+  {
+    "id": 760,
+    "name": "Spain",
+    "tla": "ESP",
+    "crest_url": "/archive/worldcup2026/crests/760.svg",
+    "group_name": "H"
+  },
+  {
+    "id": 758,
+    "name": "Uruguay",
+    "tla": "URU",
+    "crest_url": "/archive/worldcup2026/crests/758.svg",
+    "group_name": "H"
+  },
+  {
+    "id": 773,
+    "name": "France",
+    "tla": "FRA",
+    "crest_url": "/archive/worldcup2026/crests/773.svg",
+    "group_name": "I"
+  },
+  {
+    "id": 8062,
+    "name": "Iraq",
+    "tla": "IRQ",
+    "crest_url": "/archive/worldcup2026/crests/iraq.svg",
+    "group_name": "I"
+  },
+  {
+    "id": 8872,
+    "name": "Norway",
+    "tla": "NOR",
+    "crest_url": "/archive/worldcup2026/crests/813.svg",
+    "group_name": "I"
+  },
+  {
+    "id": 804,
+    "name": "Senegal",
+    "tla": "SEN",
+    "crest_url": "/archive/worldcup2026/crests/senegal.svg",
+    "group_name": "I"
+  },
+  {
+    "id": 778,
+    "name": "Algeria",
+    "tla": "ALG",
+    "crest_url": "/archive/worldcup2026/crests/algeria.svg",
+    "group_name": "J"
+  },
+  {
+    "id": 762,
+    "name": "Argentina",
+    "tla": "ARG",
+    "crest_url": "/archive/worldcup2026/crests/762.png",
+    "group_name": "J"
+  },
+  {
+    "id": 816,
+    "name": "Austria",
+    "tla": "AUT",
+    "crest_url": "/archive/worldcup2026/crests/816.svg",
+    "group_name": "J"
+  },
+  {
+    "id": 8049,
+    "name": "Jordan",
+    "tla": "JOR",
+    "crest_url": "/archive/worldcup2026/crests/8049.png",
+    "group_name": "J"
+  },
+  {
+    "id": 818,
+    "name": "Colombia",
+    "tla": "COL",
+    "crest_url": "/archive/worldcup2026/crests/818.svg",
+    "group_name": "K"
+  },
+  {
+    "id": 1934,
+    "name": "Congo DR",
+    "tla": "COD",
+    "crest_url": "/archive/worldcup2026/crests/congo_dr.svg",
+    "group_name": "K"
+  },
+  {
+    "id": 765,
+    "name": "Portugal",
+    "tla": "POR",
+    "crest_url": "/archive/worldcup2026/crests/765.svg",
+    "group_name": "K"
+  },
+  {
+    "id": 8070,
+    "name": "Uzbekistan",
+    "tla": "UZB",
+    "crest_url": "/archive/worldcup2026/crests/8070.png",
+    "group_name": "K"
+  },
+  {
+    "id": 799,
+    "name": "Croatia",
+    "tla": "CRO",
+    "crest_url": "/archive/worldcup2026/crests/799.svg",
+    "group_name": "L"
+  },
+  {
+    "id": 770,
+    "name": "England",
+    "tla": "ENG",
+    "crest_url": "/archive/worldcup2026/crests/770.svg",
+    "group_name": "L"
+  },
+  {
+    "id": 763,
+    "name": "Ghana",
+    "tla": "GHA",
+    "crest_url": "/archive/worldcup2026/crests/ghana.svg",
+    "group_name": "L"
+  },
+  {
+    "id": 1836,
+    "name": "Panama",
+    "tla": "PAN",
+    "crest_url": "/archive/worldcup2026/crests/panama.svg",
+    "group_name": "L"
+  }
+]

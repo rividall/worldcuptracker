@@ -1,44 +1,24 @@
 import { BrowserRouter, Navigate, Routes, Route } from "react-router-dom";
-import SyncStatus from "@/components/SyncStatus";
-import TabBar from "@/components/TabBar";
-import TimezonePicker from "@/components/TimezonePicker";
-import CupNumbers from "@/pages/CupNumbers";
-import EliminationPhase from "@/pages/EliminationPhase";
-import GroupPhase from "@/pages/GroupPhase";
-import MyTeam from "@/pages/MyTeam";
+import CompetitionLayout from "@/components/CompetitionLayout";
+import { CURRENT_COMPETITION, LEGACY_TABS } from "@/lib/competitions";
 import { TimeZoneProvider } from "@/lib/timezone";
+import Competitions from "@/pages/Competitions";
+
+const current = CURRENT_COMPETITION;
 
 export default function App() {
   return (
     <TimeZoneProvider>
       <BrowserRouter>
-        <header className="app-header">
-          <h1>World Cup 2026</h1>
-          <div className="app-header-right">
-            <SyncStatus />
-            <TimezonePicker />
-          </div>
-        </header>
-        <main className="app-main">
-          <Routes>
-            <Route path="/" element={<Navigate to="/bracket" replace />} />
-            <Route path="/groups" element={<GroupPhase />} />
-            <Route path="/bracket" element={<EliminationPhase />} />
-            <Route path="/team" element={<MyTeam />} />
-            <Route path="/numbers" element={<CupNumbers />} />
-          </Routes>
-        </main>
-        <TabBar />
-        <footer className="app-footer">
-          Based on the graph by Emilio Sansolini{" "}
-          <a
-            href="https://www.instagram.com/emiliosansolini"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            @emiliosansolini
-          </a>
-        </footer>
+        <Routes>
+          <Route path="/" element={<Navigate to={`/${current.slug}/${current.defaultTab}`} replace />} />
+          {/* Pre-archive links (/bracket, /groups…) and home-screen shortcuts → current competition. */}
+          {LEGACY_TABS.map((tab) => (
+            <Route key={tab} path={`/${tab}`} element={<Navigate to={`/${current.slug}/${tab}`} replace />} />
+          ))}
+          <Route path="/competitions" element={<Competitions />} />
+          <Route path="/:slug/*" element={<CompetitionLayout />} />
+        </Routes>
       </BrowserRouter>
     </TimeZoneProvider>
   );

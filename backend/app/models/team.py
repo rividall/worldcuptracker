@@ -12,4 +12,4 @@ class Team(Base):
     name: Mapped[str] = mapped_column(String(100))
     tla: Mapped[str | None] = mapped_column(String(3), nullable=True)
     crest_url: Mapped[str | None] = mapped_column(String(255), nullable=True)
-    group_name: Mapped[str | None] = mapped_column(String(2), nullable=True)
+    group_name: Mapped[str | None] = mapped_column(String(30), nullable=True)

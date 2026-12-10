@@ -1,0 +1,162 @@
+{
+  "team": {
+    "id": 1935,
+    "name": "Ivory Coast",
+    "tla": "CIV",
+    "crest_url": "/archive/worldcup2026/crests/787.svg"
+  },
+  "group_name": "E",
+  "standing": {
+    "position": 2,
+    "team": {
+      "id": 1935,
+      "name": "Ivory Coast",
+      "tla": "CIV",
+      "crest_url": "/archive/worldcup2026/crests/787.svg"
+    },
+    "played": 3,
+    "won": 2,
+    "drawn": 0,
+    "lost": 1,
+    "goals_for": 4,
+    "goals_against": 2,
+    "goal_difference": 2,
+    "points": 6
+  },
+  "matches": [
+    {
+      "id": 537352,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-14T23:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 1935,
+        "name": "Ivory Coast",
+        "tla": "CIV",
+        "crest_url": "/archive/worldcup2026/crests/787.svg"
+      },
+      "away_team": {
+        "id": 791,
+        "name": "Ecuador",
+        "tla": "ECU",
+        "crest_url": "/archive/worldcup2026/crests/791.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 1935
+    },
+    {
+      "id": 537353,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-20T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 759,
+        "name": "Germany",
+        "tla": "GER",
+        "crest_url": "/archive/worldcup2026/crests/759.svg"
+      },
+      "away_team": {
+        "id": 1935,
+        "name": "Ivory Coast",
+        "tla": "CIV",
+        "crest_url": "/archive/worldcup2026/crests/787.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 759
+    },
+    {
+      "id": 537356,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-25T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 9460,
+        "name": "Curaçao",
+        "tla": "CUW",
+        "crest_url": "/archive/worldcup2026/crests/curacao.svg"
+      },
+      "away_team": {
+        "id": 1935,
+        "name": "Ivory Coast",
+        "tla": "CIV",
+        "crest_url": "/archive/worldcup2026/crests/787.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 1935
+    },
+    {
+      "id": 537424,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-30T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 1935,
+        "name": "Ivory Coast",
+        "tla": "CIV",
+        "crest_url": "/archive/worldcup2026/crests/787.svg"
+      },
+      "away_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8872
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 8412,
+      "player_name": "Nicolas Pépé",
+      "nationality": "Ivory Coast",
+      "team_id": 1935,
+      "team_tla": "CIV",
+      "team_crest": "/archive/worldcup2026/crests/787.svg",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 133584,
+      "player_name": "Amad Diallo",
+      "nationality": "Ivory Coast",
+      "team_id": 1935,
+      "team_tla": "CIV",
+      "team_crest": "/archive/worldcup2026/crests/787.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    }
+  ]
+}

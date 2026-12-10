@@ -1,0 +1,282 @@
+{
+  "team": {
+    "id": 773,
+    "name": "France",
+    "tla": "FRA",
+    "crest_url": "/archive/worldcup2026/crests/773.svg"
+  },
+  "group_name": "I",
+  "standing": {
+    "position": 1,
+    "team": {
+      "id": 773,
+      "name": "France",
+      "tla": "FRA",
+      "crest_url": "/archive/worldcup2026/crests/773.svg"
+    },
+    "played": 3,
+    "won": 3,
+    "drawn": 0,
+    "lost": 0,
+    "goals_for": 10,
+    "goals_against": 2,
+    "goal_difference": 8,
+    "points": 9
+  },
+  "matches": [
+    {
+      "id": 537391,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-16T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 804,
+        "name": "Senegal",
+        "tla": "SEN",
+        "crest_url": "/archive/worldcup2026/crests/senegal.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    },
+    {
+      "id": 537393,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-22T21:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 8062,
+        "name": "Iraq",
+        "tla": "IRQ",
+        "crest_url": "/archive/worldcup2026/crests/iraq.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    },
+    {
+      "id": 537395,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-26T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "away_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 4,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    },
+    {
+      "id": 537416,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-30T21:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 792,
+        "name": "Sweden",
+        "tla": "SWE",
+        "crest_url": "/archive/worldcup2026/crests/792.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    },
+    {
+      "id": 537375,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-04T21:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 761,
+        "name": "Paraguay",
+        "tla": "PAR",
+        "crest_url": "/archive/worldcup2026/crests/761.svg"
+      },
+      "away_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    },
+    {
+      "id": 537383,
+      "stage": "QUARTER_FINALS",
+      "group_name": null,
+      "utc_date": "2026-07-09T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    },
+    {
+      "id": 537387,
+      "stage": "SEMI_FINALS",
+      "group_name": null,
+      "utc_date": "2026-07-14T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 760
+    },
+    {
+      "id": 537389,
+      "stage": "THIRD_PLACE",
+      "group_name": null,
+      "utc_date": "2026-07-18T21:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 770,
+        "name": "England",
+        "tla": "ENG",
+        "crest_url": "/archive/worldcup2026/crests/770.svg"
+      },
+      "score": {
+        "home": 4,
+        "away": 6,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 770
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 3374,
+      "player_name": "Kylian Mbappé",
+      "nationality": "France",
+      "team_id": 773,
+      "team_tla": "FRA",
+      "team_crest": "/archive/worldcup2026/crests/773.svg",
+      "goals": 10,
+      "assists": 4,
+      "penalties": 1,
+      "played_matches": 8
+    },
+    {
+      "player_id": 3373,
+      "player_name": "Ousmane Dembélé",
+      "nationality": "France",
+      "team_id": 773,
+      "team_tla": "FRA",
+      "team_crest": "/archive/worldcup2026/crests/773.svg",
+      "goals": 6,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 8
+    },
+    {
+      "player_id": 172762,
+      "player_name": "Bradley Barcola",
+      "nationality": "France",
+      "team_id": 773,
+      "team_tla": "FRA",
+      "team_crest": "/archive/worldcup2026/crests/773.svg",
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 8
+    }
+  ]
+}

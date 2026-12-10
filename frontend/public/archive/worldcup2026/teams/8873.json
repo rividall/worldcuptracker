@@ -1,0 +1,123 @@
+{
+  "team": {
+    "id": 8873,
+    "name": "Scotland",
+    "tla": "SCO",
+    "crest_url": "/archive/worldcup2026/crests/814.svg"
+  },
+  "group_name": "C",
+  "standing": {
+    "position": 3,
+    "team": {
+      "id": 8873,
+      "name": "Scotland",
+      "tla": "SCO",
+      "crest_url": "/archive/worldcup2026/crests/814.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 0,
+    "lost": 2,
+    "goals_for": 1,
+    "goals_against": 4,
+    "goal_difference": -3,
+    "points": 3
+  },
+  "matches": [
+    {
+      "id": 537340,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-14T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 836,
+        "name": "Haiti",
+        "tla": "HAI",
+        "crest_url": "/archive/worldcup2026/crests/haiti.svg"
+      },
+      "away_team": {
+        "id": 8873,
+        "name": "Scotland",
+        "tla": "SCO",
+        "crest_url": "/archive/worldcup2026/crests/814.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8873
+    },
+    {
+      "id": 537342,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-19T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8873,
+        "name": "Scotland",
+        "tla": "SCO",
+        "crest_url": "/archive/worldcup2026/crests/814.svg"
+      },
+      "away_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 815
+    },
+    {
+      "id": 537343,
+      "stage": "GROUP_STAGE",
+      "group_name": "C",
+      "utc_date": "2026-06-24T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8873,
+        "name": "Scotland",
+        "tla": "SCO",
+        "crest_url": "/archive/worldcup2026/crests/814.svg"
+      },
+      "away_team": {
+        "id": 764,
+        "name": "Brazil",
+        "tla": "BRA",
+        "crest_url": "/archive/worldcup2026/crests/764.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 764
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 34646,
+      "player_name": "John McGinn",
+      "nationality": "Scotland",
+      "team_id": 8873,
+      "team_tla": "SCO",
+      "team_crest": "/archive/worldcup2026/crests/814.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 3
+    }
+  ]
+}

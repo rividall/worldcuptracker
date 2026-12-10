@@ -17,6 +17,8 @@ export interface Match {
   id: number;
   stage: string;
   group_name: string | null;
+  /** League/group round number. Absent in snapshots taken before it existed (worldcup2026). */
+  matchday?: number | null;
   utc_date: string;
   status: string;
   home_team: Team | null;
@@ -44,7 +46,17 @@ export interface Group {
   matches: Match[];
 }
 
-export interface BracketMatch extends Match {
+/**
+ * A knockout tie. Single-match ties (World Cup) are just the match. Two-legged
+ * ties (Champions League): id = first leg, score = aggregate, status/utc_date =
+ * live or next leg, winner = aggregate winner, `legs` = both legs.
+ * `legs` is absent in snapshots taken before ties existed (worldcup2026).
+ */
+export interface Tie extends Match {
+  legs?: Match[] | null;
+}
+
+export interface BracketMatch extends Tie {
   position: number;
   feeds_into_match_id: number | null;
 }
@@ -57,6 +69,8 @@ export interface Round {
 export interface Bracket {
   rounds: Round[];
   third_place: Match | null;
+  /** Champions League knockout play-offs, outside the radial tree. */
+  playoffs?: Round | null;
   champion_team_id: number | null;
 }
 
@@ -90,6 +104,8 @@ export interface TeamDetail {
   standing: Standing | null;
   matches: Match[];
   scorers: Scorer[];
+  /** Knockout ties with aggregate winners (absent in older snapshots). */
+  ties?: Tie[];
 }
 
 export interface TournamentTotals {

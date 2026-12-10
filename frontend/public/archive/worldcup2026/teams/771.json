@@ -1,0 +1,213 @@
+{
+  "team": {
+    "id": 771,
+    "name": "United States",
+    "tla": "USA",
+    "crest_url": "/archive/worldcup2026/crests/usa.svg"
+  },
+  "group_name": "D",
+  "standing": {
+    "position": 1,
+    "team": {
+      "id": 771,
+      "name": "United States",
+      "tla": "USA",
+      "crest_url": "/archive/worldcup2026/crests/usa.svg"
+    },
+    "played": 3,
+    "won": 2,
+    "drawn": 0,
+    "lost": 1,
+    "goals_for": 8,
+    "goals_against": 4,
+    "goal_difference": 4,
+    "points": 6
+  },
+  "matches": [
+    {
+      "id": 537345,
+      "stage": "GROUP_STAGE",
+      "group_name": "D",
+      "utc_date": "2026-06-13T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 771,
+        "name": "United States",
+        "tla": "USA",
+        "crest_url": "/archive/worldcup2026/crests/usa.svg"
+      },
+      "away_team": {
+        "id": 761,
+        "name": "Paraguay",
+        "tla": "PAR",
+        "crest_url": "/archive/worldcup2026/crests/761.svg"
+      },
+      "score": {
+        "home": 4,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 771
+    },
+    {
+      "id": 537348,
+      "stage": "GROUP_STAGE",
+      "group_name": "D",
+      "utc_date": "2026-06-19T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 771,
+        "name": "United States",
+        "tla": "USA",
+        "crest_url": "/archive/worldcup2026/crests/usa.svg"
+      },
+      "away_team": {
+        "id": 779,
+        "name": "Australia",
+        "tla": "AUS",
+        "crest_url": "/archive/worldcup2026/crests/779.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 771
+    },
+    {
+      "id": 537349,
+      "stage": "GROUP_STAGE",
+      "group_name": "D",
+      "utc_date": "2026-06-26T02:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 803,
+        "name": "Turkey",
+        "tla": "TUR",
+        "crest_url": "/archive/worldcup2026/crests/803.svg"
+      },
+      "away_team": {
+        "id": 771,
+        "name": "United States",
+        "tla": "USA",
+        "crest_url": "/archive/worldcup2026/crests/usa.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 803
+    },
+    {
+      "id": 537421,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-02T00:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 771,
+        "name": "United States",
+        "tla": "USA",
+        "crest_url": "/archive/worldcup2026/crests/usa.svg"
+      },
+      "away_team": {
+        "id": 1060,
+        "name": "Bosnia-Herzegovina",
+        "tla": "BIH",
+        "crest_url": "/archive/worldcup2026/crests/bosnia.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 771
+    },
+    {
+      "id": 537380,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-07T00:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 771,
+        "name": "United States",
+        "tla": "USA",
+        "crest_url": "/archive/worldcup2026/crests/usa.svg"
+      },
+      "away_team": {
+        "id": 805,
+        "name": "Belgium",
+        "tla": "BEL",
+        "crest_url": "/archive/worldcup2026/crests/805.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 4,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 805
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 131040,
+      "player_name": "Folarin Balogun",
+      "nationality": "USA",
+      "team_id": 771,
+      "team_tla": "USA",
+      "team_crest": "/archive/worldcup2026/crests/usa.svg",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 5
+    },
+    {
+      "player_id": 144470,
+      "player_name": "Malik Tillman",
+      "nationality": "USA",
+      "team_id": 771,
+      "team_tla": "USA",
+      "team_crest": "/archive/worldcup2026/crests/usa.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 5
+    },
+    {
+      "player_id": 136733,
+      "player_name": "Gio Reyna",
+      "nationality": "USA",
+      "team_id": 771,
+      "team_tla": "USA",
+      "team_crest": "/archive/worldcup2026/crests/usa.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 5
+    },
+    {
+      "player_id": 177823,
+      "player_name": "Alex Freeman",
+      "nationality": "USA",
+      "team_id": 771,
+      "team_tla": "USA",
+      "team_crest": "/archive/worldcup2026/crests/usa.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 5
+    }
+  ]
+}

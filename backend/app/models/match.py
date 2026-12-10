@@ -12,7 +12,11 @@ class Match(Base):
     # football-data.org match id (external, not auto-increment)
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=False)
     stage: Mapped[str] = mapped_column(String(20), index=True)
-    group_name: Mapped[str | None] = mapped_column(String(2), nullable=True)
+    # Lettered group ("A") for World Cup-style groups, or "League phase" for the
+    # Champions League single table. Null for knockout matches.
+    group_name: Mapped[str | None] = mapped_column(String(30), nullable=True)
+    # Matchday number from the feed (league/group rounds); null if not provided.
+    matchday: Mapped[int | None] = mapped_column(Integer, nullable=True)
     utc_date: Mapped[datetime] = mapped_column(DateTime(timezone=True))
     status: Mapped[str] = mapped_column(String(20), index=True)
     home_team_id: Mapped[int | None] = mapped_column(ForeignKey("teams.id"), nullable=True)

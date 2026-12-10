@@ -1,0 +1,135 @@
+{
+  "team": {
+    "id": 840,
+    "name": "Iran",
+    "tla": "IRN",
+    "crest_url": "/archive/worldcup2026/crests/iran.svg"
+  },
+  "group_name": "G",
+  "standing": {
+    "position": 3,
+    "team": {
+      "id": 840,
+      "name": "Iran",
+      "tla": "IRN",
+      "crest_url": "/archive/worldcup2026/crests/iran.svg"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 3,
+    "lost": 0,
+    "goals_for": 3,
+    "goals_against": 3,
+    "goal_difference": 0,
+    "points": 3
+  },
+  "matches": [
+    {
+      "id": 537364,
+      "stage": "GROUP_STAGE",
+      "group_name": "G",
+      "utc_date": "2026-06-16T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 840,
+        "name": "Iran",
+        "tla": "IRN",
+        "crest_url": "/archive/worldcup2026/crests/iran.svg"
+      },
+      "away_team": {
+        "id": 783,
+        "name": "New Zealand",
+        "tla": "NZL",
+        "crest_url": "/archive/worldcup2026/crests/783.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537365,
+      "stage": "GROUP_STAGE",
+      "group_name": "G",
+      "utc_date": "2026-06-21T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 805,
+        "name": "Belgium",
+        "tla": "BEL",
+        "crest_url": "/archive/worldcup2026/crests/805.svg"
+      },
+      "away_team": {
+        "id": 840,
+        "name": "Iran",
+        "tla": "IRN",
+        "crest_url": "/archive/worldcup2026/crests/iran.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537368,
+      "stage": "GROUP_STAGE",
+      "group_name": "G",
+      "utc_date": "2026-06-27T03:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 825,
+        "name": "Egypt",
+        "tla": "EGY",
+        "crest_url": "/archive/worldcup2026/crests/825.svg"
+      },
+      "away_team": {
+        "id": 840,
+        "name": "Iran",
+        "tla": "IRN",
+        "crest_url": "/archive/worldcup2026/crests/iran.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 3804,
+      "player_name": "Ramin Rezaeian",
+      "nationality": "Iran",
+      "team_id": 840,
+      "team_tla": "IRN",
+      "team_crest": "/archive/worldcup2026/crests/iran.svg",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 3
+    },
+    {
+      "player_id": 172641,
+      "player_name": "Mohammad Mohebi",
+      "nationality": "Iran",
+      "team_id": 840,
+      "team_tla": "IRN",
+      "team_crest": "/archive/worldcup2026/crests/iran.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 3
+    }
+  ]
+}

@@ -11,7 +11,7 @@ class GroupStanding(Base):
     __table_args__ = (UniqueConstraint("group_name", "team_id"),)
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
-    group_name: Mapped[str] = mapped_column(String(2), index=True)
+    group_name: Mapped[str] = mapped_column(String(30), index=True)
     team_id: Mapped[int] = mapped_column(ForeignKey("teams.id"))
     position: Mapped[int] = mapped_column(Integer)
     played: Mapped[int] = mapped_column(Integer, default=0)

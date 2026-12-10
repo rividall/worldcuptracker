@@ -1,0 +1,201 @@
+{
+  "team": {
+    "id": 828,
+    "name": "Canada",
+    "tla": "CAN",
+    "crest_url": "/archive/worldcup2026/crests/canada.svg"
+  },
+  "group_name": "B",
+  "standing": {
+    "position": 2,
+    "team": {
+      "id": 828,
+      "name": "Canada",
+      "tla": "CAN",
+      "crest_url": "/archive/worldcup2026/crests/canada.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 1,
+    "lost": 1,
+    "goals_for": 8,
+    "goals_against": 3,
+    "goal_difference": 5,
+    "points": 4
+  },
+  "matches": [
+    {
+      "id": 537333,
+      "stage": "GROUP_STAGE",
+      "group_name": "B",
+      "utc_date": "2026-06-12T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 828,
+        "name": "Canada",
+        "tla": "CAN",
+        "crest_url": "/archive/worldcup2026/crests/canada.svg"
+      },
+      "away_team": {
+        "id": 1060,
+        "name": "Bosnia-Herzegovina",
+        "tla": "BIH",
+        "crest_url": "/archive/worldcup2026/crests/bosnia.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537336,
+      "stage": "GROUP_STAGE",
+      "group_name": "B",
+      "utc_date": "2026-06-18T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 828,
+        "name": "Canada",
+        "tla": "CAN",
+        "crest_url": "/archive/worldcup2026/crests/canada.svg"
+      },
+      "away_team": {
+        "id": 8030,
+        "name": "Qatar",
+        "tla": "QAT",
+        "crest_url": "/archive/worldcup2026/crests/8030.svg"
+      },
+      "score": {
+        "home": 6,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 828
+    },
+    {
+      "id": 537337,
+      "stage": "GROUP_STAGE",
+      "group_name": "B",
+      "utc_date": "2026-06-24T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 788,
+        "name": "Switzerland",
+        "tla": "SUI",
+        "crest_url": "/archive/worldcup2026/crests/788.svg"
+      },
+      "away_team": {
+        "id": 828,
+        "name": "Canada",
+        "tla": "CAN",
+        "crest_url": "/archive/worldcup2026/crests/canada.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 788
+    },
+    {
+      "id": 537417,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-28T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 774,
+        "name": "South Africa",
+        "tla": "RSA",
+        "crest_url": "/archive/worldcup2026/crests/9396.svg"
+      },
+      "away_team": {
+        "id": 828,
+        "name": "Canada",
+        "tla": "CAN",
+        "crest_url": "/archive/worldcup2026/crests/canada.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 828
+    },
+    {
+      "id": 537376,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-04T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 828,
+        "name": "Canada",
+        "tla": "CAN",
+        "crest_url": "/archive/worldcup2026/crests/canada.svg"
+      },
+      "away_team": {
+        "id": 815,
+        "name": "Morocco",
+        "tla": "MAR",
+        "crest_url": "/archive/worldcup2026/crests/morocco.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 815
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 8924,
+      "player_name": "Jonathan David",
+      "nationality": "Canada",
+      "team_id": 828,
+      "team_tla": "CAN",
+      "team_crest": "/archive/worldcup2026/crests/canada.svg",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 5
+    },
+    {
+      "player_id": 15958,
+      "player_name": "Cyle Larin",
+      "nationality": "Canada",
+      "team_id": 828,
+      "team_tla": "CAN",
+      "team_crest": "/archive/worldcup2026/crests/canada.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 5
+    },
+    {
+      "player_id": 171216,
+      "player_name": "Nathan-Dylan Saliba",
+      "nationality": "Canada",
+      "team_id": 828,
+      "team_tla": "CAN",
+      "team_crest": "/archive/worldcup2026/crests/canada.svg",
+      "goals": 1,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 5
+    }
+  ]
+}

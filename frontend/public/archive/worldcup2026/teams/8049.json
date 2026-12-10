@@ -1,0 +1,123 @@
+{
+  "team": {
+    "id": 8049,
+    "name": "Jordan",
+    "tla": "JOR",
+    "crest_url": "/archive/worldcup2026/crests/8049.png"
+  },
+  "group_name": "J",
+  "standing": {
+    "position": 4,
+    "team": {
+      "id": 8049,
+      "name": "Jordan",
+      "tla": "JOR",
+      "crest_url": "/archive/worldcup2026/crests/8049.png"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 0,
+    "lost": 3,
+    "goals_for": 3,
+    "goals_against": 8,
+    "goal_difference": -5,
+    "points": 0
+  },
+  "matches": [
+    {
+      "id": 537398,
+      "stage": "GROUP_STAGE",
+      "group_name": "J",
+      "utc_date": "2026-06-17T04:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 816,
+        "name": "Austria",
+        "tla": "AUT",
+        "crest_url": "/archive/worldcup2026/crests/816.svg"
+      },
+      "away_team": {
+        "id": 8049,
+        "name": "Jordan",
+        "tla": "JOR",
+        "crest_url": "/archive/worldcup2026/crests/8049.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 816
+    },
+    {
+      "id": 537400,
+      "stage": "GROUP_STAGE",
+      "group_name": "J",
+      "utc_date": "2026-06-23T03:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8049,
+        "name": "Jordan",
+        "tla": "JOR",
+        "crest_url": "/archive/worldcup2026/crests/8049.png"
+      },
+      "away_team": {
+        "id": 778,
+        "name": "Algeria",
+        "tla": "ALG",
+        "crest_url": "/archive/worldcup2026/crests/algeria.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 778
+    },
+    {
+      "id": 537401,
+      "stage": "GROUP_STAGE",
+      "group_name": "J",
+      "utc_date": "2026-06-28T02:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8049,
+        "name": "Jordan",
+        "tla": "JOR",
+        "crest_url": "/archive/worldcup2026/crests/8049.png"
+      },
+      "away_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 762
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 244174,
+      "player_name": "Ali Olwan",
+      "nationality": "Jordan",
+      "team_id": 8049,
+      "team_tla": "JOR",
+      "team_crest": "/archive/worldcup2026/crests/8049.png",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 3
+    }
+  ]
+}

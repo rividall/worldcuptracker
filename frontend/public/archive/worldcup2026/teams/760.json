@@ -1,0 +1,282 @@
+{
+  "team": {
+    "id": 760,
+    "name": "Spain",
+    "tla": "ESP",
+    "crest_url": "/archive/worldcup2026/crests/760.svg"
+  },
+  "group_name": "H",
+  "standing": {
+    "position": 1,
+    "team": {
+      "id": 760,
+      "name": "Spain",
+      "tla": "ESP",
+      "crest_url": "/archive/worldcup2026/crests/760.svg"
+    },
+    "played": 3,
+    "won": 2,
+    "drawn": 1,
+    "lost": 0,
+    "goals_for": 5,
+    "goals_against": 0,
+    "goal_difference": 5,
+    "points": 7
+  },
+  "matches": [
+    {
+      "id": 537369,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-15T16:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "away_team": {
+        "id": 1930,
+        "name": "Cape Verde Islands",
+        "tla": "CPV",
+        "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537371,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-21T16:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "away_team": {
+        "id": 801,
+        "name": "Saudi Arabia",
+        "tla": "KSA",
+        "crest_url": "/archive/worldcup2026/crests/saudi_arabia.svg"
+      },
+      "score": {
+        "home": 4,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 760
+    },
+    {
+      "id": 537373,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-27T00:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 758,
+        "name": "Uruguay",
+        "tla": "URU",
+        "crest_url": "/archive/worldcup2026/crests/758.svg"
+      },
+      "away_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 760
+    },
+    {
+      "id": 537420,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-02T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "away_team": {
+        "id": 816,
+        "name": "Austria",
+        "tla": "AUT",
+        "crest_url": "/archive/worldcup2026/crests/816.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 760
+    },
+    {
+      "id": 537379,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-06T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 765,
+        "name": "Portugal",
+        "tla": "POR",
+        "crest_url": "/archive/worldcup2026/crests/765.svg"
+      },
+      "away_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 760
+    },
+    {
+      "id": 537384,
+      "stage": "QUARTER_FINALS",
+      "group_name": null,
+      "utc_date": "2026-07-10T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "away_team": {
+        "id": 805,
+        "name": "Belgium",
+        "tla": "BEL",
+        "crest_url": "/archive/worldcup2026/crests/805.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 760
+    },
+    {
+      "id": 537387,
+      "stage": "SEMI_FINALS",
+      "group_name": null,
+      "utc_date": "2026-07-14T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 760
+    },
+    {
+      "id": 537390,
+      "stage": "FINAL",
+      "group_name": null,
+      "utc_date": "2026-07-19T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "away_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "EXTRA_TIME"
+      },
+      "winner_team_id": 760
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 180137,
+      "player_name": "Mikel Oyarzabal",
+      "nationality": "Spain",
+      "team_id": 760,
+      "team_tla": "ESP",
+      "team_crest": "/archive/worldcup2026/crests/760.svg",
+      "goals": 5,
+      "assists": 1,
+      "penalties": 1,
+      "played_matches": 8
+    },
+    {
+      "player_id": 81037,
+      "player_name": "Pedro Porro",
+      "nationality": "Spain",
+      "team_id": 760,
+      "team_tla": "ESP",
+      "team_crest": "/archive/worldcup2026/crests/760.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 8
+    },
+    {
+      "player_id": 7935,
+      "player_name": "Mikel Merino",
+      "nationality": "Spain",
+      "team_id": 760,
+      "team_tla": "ESP",
+      "team_crest": "/archive/worldcup2026/crests/760.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 8
+    }
+  ]
+}

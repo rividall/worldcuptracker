@@ -1,0 +1,201 @@
+{
+  "team": {
+    "id": 769,
+    "name": "Mexico",
+    "tla": "MEX",
+    "crest_url": "/archive/worldcup2026/crests/769.svg"
+  },
+  "group_name": "A",
+  "standing": {
+    "position": 1,
+    "team": {
+      "id": 769,
+      "name": "Mexico",
+      "tla": "MEX",
+      "crest_url": "/archive/worldcup2026/crests/769.svg"
+    },
+    "played": 3,
+    "won": 3,
+    "drawn": 0,
+    "lost": 0,
+    "goals_for": 6,
+    "goals_against": 0,
+    "goal_difference": 6,
+    "points": 9
+  },
+  "matches": [
+    {
+      "id": 537327,
+      "stage": "GROUP_STAGE",
+      "group_name": "A",
+      "utc_date": "2026-06-11T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 769,
+        "name": "Mexico",
+        "tla": "MEX",
+        "crest_url": "/archive/worldcup2026/crests/769.svg"
+      },
+      "away_team": {
+        "id": 774,
+        "name": "South Africa",
+        "tla": "RSA",
+        "crest_url": "/archive/worldcup2026/crests/9396.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 769
+    },
+    {
+      "id": 537330,
+      "stage": "GROUP_STAGE",
+      "group_name": "A",
+      "utc_date": "2026-06-19T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 769,
+        "name": "Mexico",
+        "tla": "MEX",
+        "crest_url": "/archive/worldcup2026/crests/769.svg"
+      },
+      "away_team": {
+        "id": 772,
+        "name": "South Korea",
+        "tla": "KOR",
+        "crest_url": "/archive/worldcup2026/crests/772.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 769
+    },
+    {
+      "id": 537331,
+      "stage": "GROUP_STAGE",
+      "group_name": "A",
+      "utc_date": "2026-06-25T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 798,
+        "name": "Czechia",
+        "tla": "CZE",
+        "crest_url": "/archive/worldcup2026/crests/798.svg"
+      },
+      "away_team": {
+        "id": 769,
+        "name": "Mexico",
+        "tla": "MEX",
+        "crest_url": "/archive/worldcup2026/crests/769.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 769
+    },
+    {
+      "id": 537425,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-01T02:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 769,
+        "name": "Mexico",
+        "tla": "MEX",
+        "crest_url": "/archive/worldcup2026/crests/769.svg"
+      },
+      "away_team": {
+        "id": 791,
+        "name": "Ecuador",
+        "tla": "ECU",
+        "crest_url": "/archive/worldcup2026/crests/791.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 769
+    },
+    {
+      "id": 537378,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-06T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 769,
+        "name": "Mexico",
+        "tla": "MEX",
+        "crest_url": "/archive/worldcup2026/crests/769.svg"
+      },
+      "away_team": {
+        "id": 770,
+        "name": "England",
+        "tla": "ENG",
+        "crest_url": "/archive/worldcup2026/crests/770.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 770
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 39237,
+      "player_name": "Julián Quiñones",
+      "nationality": "Colombia",
+      "team_id": 769,
+      "team_tla": "MEX",
+      "team_crest": "/archive/worldcup2026/crests/769.svg",
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 5
+    },
+    {
+      "player_id": 3305,
+      "player_name": "Raúl Jiménez",
+      "nationality": "Mexico",
+      "team_id": 769,
+      "team_tla": "MEX",
+      "team_crest": "/archive/worldcup2026/crests/769.svg",
+      "goals": 3,
+      "assists": null,
+      "penalties": 1,
+      "played_matches": 5
+    },
+    {
+      "player_id": 39927,
+      "player_name": "Luis Romo",
+      "nationality": "Mexico",
+      "team_id": 769,
+      "team_tla": "MEX",
+      "team_crest": "/archive/worldcup2026/crests/769.svg",
+      "goals": 1,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 5
+    }
+  ]
+}

@@ -1,16 +1,23 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Match, TeamDetail, TeamListItem } from "@/api/types";
 import { anyLive, FINISHED_STATUS, IDLE_POLL_MS, isLive, LIVE_POLL_MS } from "@/api/types";
-import { getTeam, getTeams } from "@/api/worldcup";
 import LiveBadge from "@/components/LiveBadge";
 import Stat from "@/components/Stat";
 import { useKickoffFormatter } from "@/lib/timezone";
 import { usePolling } from "@/hooks/usePolling";
+import { useApi, useCompetition } from "@/lib/competition";
 
-const STORAGE_KEY = "worldcup.myteam";
+// Per competition: team ids differ between tournaments (Spain in the World Cup,
+// Real Madrid in the Champions League).
+const storageKey = (slug: string) => `futbol.myteam.${slug}`;
+
+// "A" → "Group A"; named tables ("League phase") stay as they are.
+const groupLabel = (name: string) => (name.length <= 2 ? `Group ${name}` : name);
 
 const STAGE_LABELS: Record<string, string> = {
   GROUP_STAGE: "Group",
+  LEAGUE_STAGE: "League phase",
+  PLAYOFFS: "Knockout play-offs",
   LAST_32: "Round of 32",
   LAST_16: "Round of 16",
   QUARTER_FINALS: "Quarter-final",
@@ -24,6 +31,7 @@ const STAGE_LABELS: Record<string, string> = {
 const NEXT_STAGE: Record<string, string> = {
   GROUP_STAGE: "LAST_32",
   LAST_32: "LAST_16",
+  PLAYOFFS: "LAST_16",
   LAST_16: "QUARTER_FINALS",
   QUARTER_FINALS: "SEMI_FINALS",
   SEMI_FINALS: "FINAL",
@@ -98,11 +106,25 @@ function teamStatus(detail: TeamDetail): { label: string; tone: string } {
 
   const last = finished[finished.length - 1];
   if (last) {
+    if (last.stage === "LEAGUE_STAGE") {
+      // Champions League league phase: 1–8 go straight to the Round of 16,
+      // 9–24 to the knockout play-offs, 25+ are out.
+      const pos = detail.standing?.position;
+      if (pos != null && pos <= 8) return { label: STAGE_LABELS.LAST_16, tone: "in" };
+      if (pos != null && pos <= 24) return { label: STAGE_LABELS.PLAYOFFS, tone: "in" };
+      return { label: "Out · League phase", tone: "out" };
+    }
     if (last.stage !== "GROUP_STAGE") {
-      // Knockout: a LOSS eliminates them. A win means they advanced — the next
-      // match just isn't assigned in the data yet (the slot is still TBD), so
-      // show the round they're headed to.
-      if (resultFor(last, id) === "L") return { label: `Out · ${STAGE_LABELS[last.stage]}`, tone: "out" };
+      // Knockout: losing the TIE eliminates them. A win means they advanced —
+      // the next match just isn't assigned in the data yet (the slot is still
+      // TBD), so show the round they're headed to. Two-legged ties (CL) are
+      // decided on aggregate by the backend (`detail.ties`), not by the last
+      // leg; snapshots without ties (worldcup2026) fall back to the match.
+      const tie = detail.ties?.find((t) => (t.legs ?? [t]).some((leg) => leg.id === last.id));
+      const lost = tie
+        ? tie.winner_team_id !== null && tie.winner_team_id !== id
+        : resultFor(last, id) === "L";
+      if (lost) return { label: `Out · ${STAGE_LABELS[last.stage]}`, tone: "out" };
       const next = NEXT_STAGE[last.stage];
       return { label: next ? STAGE_LABELS[next] : "🏆 Champions", tone: "in" };
     }
@@ -110,7 +132,7 @@ function teamStatus(detail: TeamDetail): { label: string; tone: string } {
       return { label: STAGE_LABELS[NEXT_STAGE.GROUP_STAGE], tone: "in" };
     return { label: "Out · Group stage", tone: "out" };
   }
-  return { label: "Group stage", tone: "neutral" };
+  return { label: "Not started", tone: "neutral" };
 }
 
 function TeamMatchRow({
@@ -118,11 +140,14 @@ function TeamMatchRow({
   teamId,
   kickoffFormat,
   isNext,
+  leg,
 }: {
   match: Match;
   teamId: number;
   kickoffFormat: Intl.DateTimeFormat;
   isNext: boolean;
+  /** "1st leg" / "2nd leg" for two-legged ties */
+  leg?: string;
 }) {
   const opp = opponent(match, teamId);
   const g = goalsFor(match, teamId);
@@ -131,7 +156,10 @@ function TeamMatchRow({
   const shootout = match.score.duration === "PENALTY_SHOOTOUT";
   return (
     <li className={`tmatch${isLive(match) ? " is-live" : ""}`}>
-      <span className="tmatch-stage">{STAGE_LABELS[match.stage] ?? match.stage}</span>
+      <span className="tmatch-stage">
+        {STAGE_LABELS[match.stage] ?? match.stage}
+        {leg && <small className="tmatch-leg">{leg}</small>}
+      </span>
       <span className="tmatch-opp">
         <span className="tmatch-ha">{home ? "vs" : "@"}</span>
         {opp?.crest_url && <img src={opp.crest_url} alt="" className="crest-sm" />}
@@ -167,6 +195,12 @@ function TeamDetailView({ detail }: { detail: TeamDetail }) {
     .slice(-5)
     .map((m) => resultFor(m, id)!);
   const next = detail.matches.find((m) => m.status !== FINISHED_STATUS);
+  // Match id → "1st leg" / "2nd leg", for two-legged knockout ties.
+  const legLabels = new Map<number, string>();
+  for (const tie of detail.ties ?? []) {
+    if (tie.legs && tie.legs.length > 1)
+      tie.legs.forEach((leg, i) => legLabels.set(leg.id, i === 0 ? "1st leg" : "2nd leg"));
+  }
 
   return (
     <div className="team-detail">
@@ -175,7 +209,7 @@ function TeamDetailView({ detail }: { detail: TeamDetail }) {
         <div className="team-id">
           <h2>{detail.team.name}</h2>
           <div className="team-meta">
-            {detail.group_name && <span>Group {detail.group_name}</span>}
+            {detail.group_name && <span>{groupLabel(detail.group_name)}</span>}
             <span className={`team-status ${status.tone}`}>{status.label}</span>
           </div>
         </div>
@@ -221,6 +255,7 @@ function TeamDetailView({ detail }: { detail: TeamDetail }) {
               teamId={id}
               kickoffFormat={kickoffFormat}
               isNext={m.id === next?.id}
+              leg={legLabels.get(m.id)}
             />
           ))}
         </ul>
@@ -271,6 +306,9 @@ function groupedTeams(teams: TeamListItem[]): [string, TeamListItem[]][] {
 }
 
 export default function MyTeam() {
+  const { getTeams, getTeam } = useApi();
+  const competition = useCompetition();
+  const STORAGE_KEY = storageKey(competition.slug);
   const { data: teams } = usePolling(getTeams, IDLE_POLL_MS);
   const [teamId, setTeamId] = useState<number | null>(() => {
     try {
@@ -292,7 +330,7 @@ export default function MyTeam() {
     } catch {
       /* ignore */
     }
-  }, [teamId]);
+  }, [teamId, STORAGE_KEY]);
 
   useEffect(() => {
     if (teamId == null) {
@@ -314,6 +352,12 @@ export default function MyTeam() {
           if (!cancelled) setError(e instanceof Error ? e.message : "Failed to load team");
         });
     load();
+    if (competition.archived) {
+      // Frozen snapshot: load once, never poll.
+      return () => {
+        cancelled = true;
+      };
+    }
     const timer = setInterval(() => {
       if (document.visibilityState === "visible") load();
     }, live ? LIVE_POLL_MS : IDLE_POLL_MS);
@@ -321,7 +365,7 @@ export default function MyTeam() {
       cancelled = true;
       clearInterval(timer);
     };
-  }, [teamId, live]);
+  }, [teamId, live, getTeam, competition.archived]);
 
   const groups = useMemo(() => (teams ? groupedTeams(teams) : []), [teams]);
   const shown = detail && detail.team.id === teamId ? detail : null;
@@ -337,7 +381,7 @@ export default function MyTeam() {
         >
           <option value="">Choose a team…</option>
           {groups.map(([group, list]) => (
-            <optgroup key={group} label={group === "Other" ? "Other" : `Group ${group}`}>
+            <optgroup key={group} label={group === "Other" ? "Other" : groupLabel(group)}>
               {list.map((t) => (
                 <option key={t.id} value={t.id}>
                   {t.name}

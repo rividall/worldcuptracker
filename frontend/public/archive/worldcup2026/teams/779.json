@@ -1,0 +1,162 @@
+{
+  "team": {
+    "id": 779,
+    "name": "Australia",
+    "tla": "AUS",
+    "crest_url": "/archive/worldcup2026/crests/779.svg"
+  },
+  "group_name": "D",
+  "standing": {
+    "position": 2,
+    "team": {
+      "id": 779,
+      "name": "Australia",
+      "tla": "AUS",
+      "crest_url": "/archive/worldcup2026/crests/779.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 1,
+    "lost": 1,
+    "goals_for": 2,
+    "goals_against": 2,
+    "goal_difference": 0,
+    "points": 4
+  },
+  "matches": [
+    {
+      "id": 537346,
+      "stage": "GROUP_STAGE",
+      "group_name": "D",
+      "utc_date": "2026-06-14T04:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 779,
+        "name": "Australia",
+        "tla": "AUS",
+        "crest_url": "/archive/worldcup2026/crests/779.svg"
+      },
+      "away_team": {
+        "id": 803,
+        "name": "Turkey",
+        "tla": "TUR",
+        "crest_url": "/archive/worldcup2026/crests/803.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 779
+    },
+    {
+      "id": 537348,
+      "stage": "GROUP_STAGE",
+      "group_name": "D",
+      "utc_date": "2026-06-19T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 771,
+        "name": "United States",
+        "tla": "USA",
+        "crest_url": "/archive/worldcup2026/crests/usa.svg"
+      },
+      "away_team": {
+        "id": 779,
+        "name": "Australia",
+        "tla": "AUS",
+        "crest_url": "/archive/worldcup2026/crests/779.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 771
+    },
+    {
+      "id": 537350,
+      "stage": "GROUP_STAGE",
+      "group_name": "D",
+      "utc_date": "2026-06-26T02:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 761,
+        "name": "Paraguay",
+        "tla": "PAR",
+        "crest_url": "/archive/worldcup2026/crests/761.svg"
+      },
+      "away_team": {
+        "id": 779,
+        "name": "Australia",
+        "tla": "AUS",
+        "crest_url": "/archive/worldcup2026/crests/779.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537428,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-03T18:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 779,
+        "name": "Australia",
+        "tla": "AUS",
+        "crest_url": "/archive/worldcup2026/crests/779.svg"
+      },
+      "away_team": {
+        "id": 825,
+        "name": "Egypt",
+        "tla": "EGY",
+        "crest_url": "/archive/worldcup2026/crests/825.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": 2,
+        "penalties_away": 4,
+        "duration": "PENALTY_SHOOTOUT"
+      },
+      "winner_team_id": 825
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 176991,
+      "player_name": "Nestor Irankunda",
+      "nationality": "Australia",
+      "team_id": 779,
+      "team_tla": "AUS",
+      "team_crest": "/archive/worldcup2026/crests/779.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 4635,
+      "player_name": "Connor Metcalfe",
+      "nationality": "Australia",
+      "team_id": 779,
+      "team_tla": "AUS",
+      "team_crest": "/archive/worldcup2026/crests/779.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    }
+  ]
+}

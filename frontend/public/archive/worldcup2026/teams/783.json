@@ -1,0 +1,123 @@
+{
+  "team": {
+    "id": 783,
+    "name": "New Zealand",
+    "tla": "NZL",
+    "crest_url": "/archive/worldcup2026/crests/783.svg"
+  },
+  "group_name": "G",
+  "standing": {
+    "position": 4,
+    "team": {
+      "id": 783,
+      "name": "New Zealand",
+      "tla": "NZL",
+      "crest_url": "/archive/worldcup2026/crests/783.svg"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 1,
+    "lost": 2,
+    "goals_for": 4,
+    "goals_against": 10,
+    "goal_difference": -6,
+    "points": 1
+  },
+  "matches": [
+    {
+      "id": 537364,
+      "stage": "GROUP_STAGE",
+      "group_name": "G",
+      "utc_date": "2026-06-16T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 840,
+        "name": "Iran",
+        "tla": "IRN",
+        "crest_url": "/archive/worldcup2026/crests/iran.svg"
+      },
+      "away_team": {
+        "id": 783,
+        "name": "New Zealand",
+        "tla": "NZL",
+        "crest_url": "/archive/worldcup2026/crests/783.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537366,
+      "stage": "GROUP_STAGE",
+      "group_name": "G",
+      "utc_date": "2026-06-22T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 783,
+        "name": "New Zealand",
+        "tla": "NZL",
+        "crest_url": "/archive/worldcup2026/crests/783.svg"
+      },
+      "away_team": {
+        "id": 825,
+        "name": "Egypt",
+        "tla": "EGY",
+        "crest_url": "/archive/worldcup2026/crests/825.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 825
+    },
+    {
+      "id": 537367,
+      "stage": "GROUP_STAGE",
+      "group_name": "G",
+      "utc_date": "2026-06-27T03:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 783,
+        "name": "New Zealand",
+        "tla": "NZL",
+        "crest_url": "/archive/worldcup2026/crests/783.svg"
+      },
+      "away_team": {
+        "id": 805,
+        "name": "Belgium",
+        "tla": "BEL",
+        "crest_url": "/archive/worldcup2026/crests/805.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 5,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 805
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 118981,
+      "player_name": "Elijah Just",
+      "nationality": "New Zealand",
+      "team_id": 783,
+      "team_tla": "NZL",
+      "team_crest": "/archive/worldcup2026/crests/783.svg",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 3
+    }
+  ]
+}

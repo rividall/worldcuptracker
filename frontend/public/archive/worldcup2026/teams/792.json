@@ -1,0 +1,198 @@
+{
+  "team": {
+    "id": 792,
+    "name": "Sweden",
+    "tla": "SWE",
+    "crest_url": "/archive/worldcup2026/crests/792.svg"
+  },
+  "group_name": "F",
+  "standing": {
+    "position": 3,
+    "team": {
+      "id": 792,
+      "name": "Sweden",
+      "tla": "SWE",
+      "crest_url": "/archive/worldcup2026/crests/792.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 1,
+    "lost": 1,
+    "goals_for": 7,
+    "goals_against": 7,
+    "goal_difference": 0,
+    "points": 4
+  },
+  "matches": [
+    {
+      "id": 537358,
+      "stage": "GROUP_STAGE",
+      "group_name": "F",
+      "utc_date": "2026-06-15T02:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 792,
+        "name": "Sweden",
+        "tla": "SWE",
+        "crest_url": "/archive/worldcup2026/crests/792.svg"
+      },
+      "away_team": {
+        "id": 802,
+        "name": "Tunisia",
+        "tla": "TUN",
+        "crest_url": "/archive/worldcup2026/crests/tunisia.svg"
+      },
+      "score": {
+        "home": 5,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 792
+    },
+    {
+      "id": 537359,
+      "stage": "GROUP_STAGE",
+      "group_name": "F",
+      "utc_date": "2026-06-20T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8601,
+        "name": "Netherlands",
+        "tla": "NED",
+        "crest_url": "/archive/worldcup2026/crests/8601.svg"
+      },
+      "away_team": {
+        "id": 792,
+        "name": "Sweden",
+        "tla": "SWE",
+        "crest_url": "/archive/worldcup2026/crests/792.svg"
+      },
+      "score": {
+        "home": 5,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8601
+    },
+    {
+      "id": 537362,
+      "stage": "GROUP_STAGE",
+      "group_name": "F",
+      "utc_date": "2026-06-25T23:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 766,
+        "name": "Japan",
+        "tla": "JPN",
+        "crest_url": "/archive/worldcup2026/crests/766.svg"
+      },
+      "away_team": {
+        "id": 792,
+        "name": "Sweden",
+        "tla": "SWE",
+        "crest_url": "/archive/worldcup2026/crests/792.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537416,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-30T21:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 792,
+        "name": "Sweden",
+        "tla": "SWE",
+        "crest_url": "/archive/worldcup2026/crests/792.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 145613,
+      "player_name": "Yasin Ayari",
+      "nationality": "Sweden",
+      "team_id": 792,
+      "team_tla": "SWE",
+      "team_crest": "/archive/worldcup2026/crests/792.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 166376,
+      "player_name": "Anthony Elanga",
+      "nationality": "Sweden",
+      "team_id": 792,
+      "team_tla": "SWE",
+      "team_crest": "/archive/worldcup2026/crests/792.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 6486,
+      "player_name": "Alexander Isak",
+      "nationality": "Sweden",
+      "team_id": 792,
+      "team_tla": "SWE",
+      "team_crest": "/archive/worldcup2026/crests/792.svg",
+      "goals": 1,
+      "assists": 3,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 8279,
+      "player_name": "Viktor Gyökeres",
+      "nationality": "Sweden",
+      "team_id": 792,
+      "team_tla": "SWE",
+      "team_crest": "/archive/worldcup2026/crests/792.svg",
+      "goals": 1,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 15354,
+      "player_name": "Mattias Svanberg",
+      "nationality": "Sweden",
+      "team_id": 792,
+      "team_tla": "SWE",
+      "team_crest": "/archive/worldcup2026/crests/792.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    }
+  ]
+}

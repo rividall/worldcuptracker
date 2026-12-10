@@ -1,6 +1,6 @@
 # Research, Analysis & Deployment Docs
 
-This folder contains all technical research, package analysis, and deployment documentation for worldcup. It follows a three-stage pipeline for integrating new packages and features.
+This folder contains all technical research, package analysis, and deployment documentation for futbol. It follows a three-stage pipeline for integrating new packages and features.
 
 ---
 
@@ -51,6 +51,7 @@ All projects in this ecosystem deploy to the home server infrastructure describe
 ### Deployment Docs
 | File | Feature | Status |
 |------|---------|--------|
+| [competition-archive-deployment.md](./competition-archive-deployment.md) | Static competition archives, multi-competition routing, switching runbook, Champions League league phase | Code complete 2026-12-10 · server switch pending |
 
 <!--
   Add rows as you create deployment docs. Format:
@@ -76,4 +77,4 @@ All projects in this ecosystem deploy to the home server infrastructure describe
 
 ---
 
-**Last Updated:** 2026-07-03
+**Last Updated:** 2026-12-10

@@ -1,0 +1,123 @@
+{
+  "team": {
+    "id": 8030,
+    "name": "Qatar",
+    "tla": "QAT",
+    "crest_url": "/archive/worldcup2026/crests/8030.svg"
+  },
+  "group_name": "B",
+  "standing": {
+    "position": 4,
+    "team": {
+      "id": 8030,
+      "name": "Qatar",
+      "tla": "QAT",
+      "crest_url": "/archive/worldcup2026/crests/8030.svg"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 1,
+    "lost": 2,
+    "goals_for": 2,
+    "goals_against": 10,
+    "goal_difference": -8,
+    "points": 1
+  },
+  "matches": [
+    {
+      "id": 537334,
+      "stage": "GROUP_STAGE",
+      "group_name": "B",
+      "utc_date": "2026-06-13T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8030,
+        "name": "Qatar",
+        "tla": "QAT",
+        "crest_url": "/archive/worldcup2026/crests/8030.svg"
+      },
+      "away_team": {
+        "id": 788,
+        "name": "Switzerland",
+        "tla": "SUI",
+        "crest_url": "/archive/worldcup2026/crests/788.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537336,
+      "stage": "GROUP_STAGE",
+      "group_name": "B",
+      "utc_date": "2026-06-18T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 828,
+        "name": "Canada",
+        "tla": "CAN",
+        "crest_url": "/archive/worldcup2026/crests/canada.svg"
+      },
+      "away_team": {
+        "id": 8030,
+        "name": "Qatar",
+        "tla": "QAT",
+        "crest_url": "/archive/worldcup2026/crests/8030.svg"
+      },
+      "score": {
+        "home": 6,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 828
+    },
+    {
+      "id": 537338,
+      "stage": "GROUP_STAGE",
+      "group_name": "B",
+      "utc_date": "2026-06-24T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 1060,
+        "name": "Bosnia-Herzegovina",
+        "tla": "BIH",
+        "crest_url": "/archive/worldcup2026/crests/bosnia.svg"
+      },
+      "away_team": {
+        "id": 8030,
+        "name": "Qatar",
+        "tla": "QAT",
+        "crest_url": "/archive/worldcup2026/crests/8030.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 1060
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 115828,
+      "player_name": "Boualem Khoukhi",
+      "nationality": "Qatar",
+      "team_id": 8030,
+      "team_tla": "QAT",
+      "team_crest": "/archive/worldcup2026/crests/8030.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 3
+    }
+  ]
+}

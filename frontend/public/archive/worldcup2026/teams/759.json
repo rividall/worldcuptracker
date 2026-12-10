@@ -1,0 +1,210 @@
+{
+  "team": {
+    "id": 759,
+    "name": "Germany",
+    "tla": "GER",
+    "crest_url": "/archive/worldcup2026/crests/759.svg"
+  },
+  "group_name": "E",
+  "standing": {
+    "position": 1,
+    "team": {
+      "id": 759,
+      "name": "Germany",
+      "tla": "GER",
+      "crest_url": "/archive/worldcup2026/crests/759.svg"
+    },
+    "played": 3,
+    "won": 2,
+    "drawn": 0,
+    "lost": 1,
+    "goals_for": 10,
+    "goals_against": 4,
+    "goal_difference": 6,
+    "points": 6
+  },
+  "matches": [
+    {
+      "id": 537351,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-14T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 759,
+        "name": "Germany",
+        "tla": "GER",
+        "crest_url": "/archive/worldcup2026/crests/759.svg"
+      },
+      "away_team": {
+        "id": 9460,
+        "name": "Curaçao",
+        "tla": "CUW",
+        "crest_url": "/archive/worldcup2026/crests/curacao.svg"
+      },
+      "score": {
+        "home": 7,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 759
+    },
+    {
+      "id": 537353,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-20T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 759,
+        "name": "Germany",
+        "tla": "GER",
+        "crest_url": "/archive/worldcup2026/crests/759.svg"
+      },
+      "away_team": {
+        "id": 1935,
+        "name": "Ivory Coast",
+        "tla": "CIV",
+        "crest_url": "/archive/worldcup2026/crests/787.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 759
+    },
+    {
+      "id": 537355,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-25T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 791,
+        "name": "Ecuador",
+        "tla": "ECU",
+        "crest_url": "/archive/worldcup2026/crests/791.svg"
+      },
+      "away_team": {
+        "id": 759,
+        "name": "Germany",
+        "tla": "GER",
+        "crest_url": "/archive/worldcup2026/crests/759.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 791
+    },
+    {
+      "id": 537415,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-06-29T20:30:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 759,
+        "name": "Germany",
+        "tla": "GER",
+        "crest_url": "/archive/worldcup2026/crests/759.svg"
+      },
+      "away_team": {
+        "id": 761,
+        "name": "Paraguay",
+        "tla": "PAR",
+        "crest_url": "/archive/worldcup2026/crests/761.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": 3,
+        "penalties_away": 4,
+        "duration": "PENALTY_SHOOTOUT"
+      },
+      "winner_team_id": 761
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 6928,
+      "player_name": "Deniz Undav",
+      "nationality": "Germany",
+      "team_id": 759,
+      "team_tla": "GER",
+      "team_crest": "/archive/worldcup2026/crests/759.svg",
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 171,
+      "player_name": "Kai Havertz",
+      "nationality": "Germany",
+      "team_id": 759,
+      "team_tla": "GER",
+      "team_crest": "/archive/worldcup2026/crests/759.svg",
+      "goals": 3,
+      "assists": null,
+      "penalties": 1,
+      "played_matches": 4
+    },
+    {
+      "player_id": 101074,
+      "player_name": "Felix Kalu Nmecha",
+      "nationality": "Germany",
+      "team_id": 759,
+      "team_tla": "GER",
+      "team_crest": "/archive/worldcup2026/crests/759.svg",
+      "goals": 1,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 184533,
+      "player_name": "Nathaniel Brown",
+      "nationality": "Germany",
+      "team_id": 759,
+      "team_tla": "GER",
+      "team_crest": "/archive/worldcup2026/crests/759.svg",
+      "goals": 1,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 3
+    },
+    {
+      "player_id": 75539,
+      "player_name": "Nico Schlotterbeck",
+      "nationality": "Germany",
+      "team_id": 759,
+      "team_tla": "GER",
+      "team_crest": "/archive/worldcup2026/crests/759.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 2
+    },
+    {
+      "player_id": 144393,
+      "player_name": "Jamal Musiala",
+      "nationality": "Germany",
+      "team_id": 759,
+      "team_tla": "GER",
+      "team_crest": "/archive/worldcup2026/crests/759.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    }
+  ]
+}

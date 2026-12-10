@@ -1,0 +1,137 @@
+{
+  "team": {
+    "id": 1930,
+    "name": "Cape Verde Islands",
+    "tla": "CPV",
+    "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+  },
+  "group_name": "H",
+  "standing": {
+    "position": 2,
+    "team": {
+      "id": 1930,
+      "name": "Cape Verde Islands",
+      "tla": "CPV",
+      "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 3,
+    "lost": 0,
+    "goals_for": 2,
+    "goals_against": 2,
+    "goal_difference": 0,
+    "points": 3
+  },
+  "matches": [
+    {
+      "id": 537369,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-15T16:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "away_team": {
+        "id": 1930,
+        "name": "Cape Verde Islands",
+        "tla": "CPV",
+        "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537372,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-21T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 758,
+        "name": "Uruguay",
+        "tla": "URU",
+        "crest_url": "/archive/worldcup2026/crests/758.svg"
+      },
+      "away_team": {
+        "id": 1930,
+        "name": "Cape Verde Islands",
+        "tla": "CPV",
+        "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537374,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-27T00:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 1930,
+        "name": "Cape Verde Islands",
+        "tla": "CPV",
+        "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+      },
+      "away_team": {
+        "id": 801,
+        "name": "Saudi Arabia",
+        "tla": "KSA",
+        "crest_url": "/archive/worldcup2026/crests/saudi_arabia.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537427,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-03T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "away_team": {
+        "id": 1930,
+        "name": "Cape Verde Islands",
+        "tla": "CPV",
+        "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "EXTRA_TIME"
+      },
+      "winner_team_id": 762
+    }
+  ],
+  "scorers": []
+}

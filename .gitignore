@@ -26,3 +26,6 @@ Thumbs.db
 
 # Docker
 *.log
+
+# DB dumps from `make backup-db` (server only)
+backups/

@@ -1,0 +1,123 @@
+{
+  "team": {
+    "id": 9460,
+    "name": "Curaçao",
+    "tla": "CUW",
+    "crest_url": "/archive/worldcup2026/crests/curacao.svg"
+  },
+  "group_name": "E",
+  "standing": {
+    "position": 4,
+    "team": {
+      "id": 9460,
+      "name": "Curaçao",
+      "tla": "CUW",
+      "crest_url": "/archive/worldcup2026/crests/curacao.svg"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 1,
+    "lost": 2,
+    "goals_for": 1,
+    "goals_against": 9,
+    "goal_difference": -8,
+    "points": 1
+  },
+  "matches": [
+    {
+      "id": 537351,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-14T17:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 759,
+        "name": "Germany",
+        "tla": "GER",
+        "crest_url": "/archive/worldcup2026/crests/759.svg"
+      },
+      "away_team": {
+        "id": 9460,
+        "name": "Curaçao",
+        "tla": "CUW",
+        "crest_url": "/archive/worldcup2026/crests/curacao.svg"
+      },
+      "score": {
+        "home": 7,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 759
+    },
+    {
+      "id": 537354,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-21T00:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 791,
+        "name": "Ecuador",
+        "tla": "ECU",
+        "crest_url": "/archive/worldcup2026/crests/791.svg"
+      },
+      "away_team": {
+        "id": 9460,
+        "name": "Curaçao",
+        "tla": "CUW",
+        "crest_url": "/archive/worldcup2026/crests/curacao.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537356,
+      "stage": "GROUP_STAGE",
+      "group_name": "E",
+      "utc_date": "2026-06-25T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 9460,
+        "name": "Curaçao",
+        "tla": "CUW",
+        "crest_url": "/archive/worldcup2026/crests/curacao.svg"
+      },
+      "away_team": {
+        "id": 1935,
+        "name": "Ivory Coast",
+        "tla": "CIV",
+        "crest_url": "/archive/worldcup2026/crests/787.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 1935
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 166156,
+      "player_name": "Livano Comenencia",
+      "nationality": "Curaçao",
+      "team_id": 9460,
+      "team_tla": "CUW",
+      "team_crest": "/archive/worldcup2026/crests/curacao.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 3
+    }
+  ]
+}

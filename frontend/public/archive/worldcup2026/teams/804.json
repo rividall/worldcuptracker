@@ -1,0 +1,186 @@
+{
+  "team": {
+    "id": 804,
+    "name": "Senegal",
+    "tla": "SEN",
+    "crest_url": "/archive/worldcup2026/crests/senegal.svg"
+  },
+  "group_name": "I",
+  "standing": {
+    "position": 3,
+    "team": {
+      "id": 804,
+      "name": "Senegal",
+      "tla": "SEN",
+      "crest_url": "/archive/worldcup2026/crests/senegal.svg"
+    },
+    "played": 3,
+    "won": 1,
+    "drawn": 0,
+    "lost": 2,
+    "goals_for": 8,
+    "goals_against": 6,
+    "goal_difference": 2,
+    "points": 3
+  },
+  "matches": [
+    {
+      "id": 537391,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-16T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 804,
+        "name": "Senegal",
+        "tla": "SEN",
+        "crest_url": "/archive/worldcup2026/crests/senegal.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    },
+    {
+      "id": 537394,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-23T00:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "away_team": {
+        "id": 804,
+        "name": "Senegal",
+        "tla": "SEN",
+        "crest_url": "/archive/worldcup2026/crests/senegal.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8872
+    },
+    {
+      "id": 537396,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-26T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 804,
+        "name": "Senegal",
+        "tla": "SEN",
+        "crest_url": "/archive/worldcup2026/crests/senegal.svg"
+      },
+      "away_team": {
+        "id": 8062,
+        "name": "Iraq",
+        "tla": "IRQ",
+        "crest_url": "/archive/worldcup2026/crests/iraq.svg"
+      },
+      "score": {
+        "home": 5,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 804
+    },
+    {
+      "id": 537422,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-01T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 805,
+        "name": "Belgium",
+        "tla": "BEL",
+        "crest_url": "/archive/worldcup2026/crests/805.svg"
+      },
+      "away_team": {
+        "id": 804,
+        "name": "Senegal",
+        "tla": "SEN",
+        "crest_url": "/archive/worldcup2026/crests/senegal.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "EXTRA_TIME"
+      },
+      "winner_team_id": 805
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 3638,
+      "player_name": "Ismaïla Sarr",
+      "nationality": "Senegal",
+      "team_id": 804,
+      "team_tla": "SEN",
+      "team_crest": "/archive/worldcup2026/crests/senegal.svg",
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 633,
+      "player_name": "Pape Gueye",
+      "nationality": "Senegal",
+      "team_id": 804,
+      "team_tla": "SEN",
+      "team_crest": "/archive/worldcup2026/crests/senegal.svg",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 171876,
+      "player_name": "Habib Diarra",
+      "nationality": "Senegal",
+      "team_id": 804,
+      "team_tla": "SEN",
+      "team_crest": "/archive/worldcup2026/crests/senegal.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 265040,
+      "player_name": "Ibrahim M'Baye",
+      "nationality": "Senegal",
+      "team_id": 804,
+      "team_tla": "SEN",
+      "team_crest": "/archive/worldcup2026/crests/senegal.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 4
+    }
+  ]
+}

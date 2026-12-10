@@ -1,0 +1,123 @@
+{
+  "team": {
+    "id": 801,
+    "name": "Saudi Arabia",
+    "tla": "KSA",
+    "crest_url": "/archive/worldcup2026/crests/saudi_arabia.svg"
+  },
+  "group_name": "H",
+  "standing": {
+    "position": 4,
+    "team": {
+      "id": 801,
+      "name": "Saudi Arabia",
+      "tla": "KSA",
+      "crest_url": "/archive/worldcup2026/crests/saudi_arabia.svg"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 2,
+    "lost": 1,
+    "goals_for": 1,
+    "goals_against": 5,
+    "goal_difference": -4,
+    "points": 2
+  },
+  "matches": [
+    {
+      "id": 537370,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-15T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 801,
+        "name": "Saudi Arabia",
+        "tla": "KSA",
+        "crest_url": "/archive/worldcup2026/crests/saudi_arabia.svg"
+      },
+      "away_team": {
+        "id": 758,
+        "name": "Uruguay",
+        "tla": "URU",
+        "crest_url": "/archive/worldcup2026/crests/758.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537371,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-21T16:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 760,
+        "name": "Spain",
+        "tla": "ESP",
+        "crest_url": "/archive/worldcup2026/crests/760.svg"
+      },
+      "away_team": {
+        "id": 801,
+        "name": "Saudi Arabia",
+        "tla": "KSA",
+        "crest_url": "/archive/worldcup2026/crests/saudi_arabia.svg"
+      },
+      "score": {
+        "home": 4,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 760
+    },
+    {
+      "id": 537374,
+      "stage": "GROUP_STAGE",
+      "group_name": "H",
+      "utc_date": "2026-06-27T00:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 1930,
+        "name": "Cape Verde Islands",
+        "tla": "CPV",
+        "crest_url": "/archive/worldcup2026/crests/cape_verde.svg"
+      },
+      "away_team": {
+        "id": 801,
+        "name": "Saudi Arabia",
+        "tla": "KSA",
+        "crest_url": "/archive/worldcup2026/crests/saudi_arabia.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 103094,
+      "player_name": "Abdulelah Al Amri",
+      "nationality": "Saudi Arabia",
+      "team_id": 801,
+      "team_tla": "KSA",
+      "team_crest": "/archive/worldcup2026/crests/saudi_arabia.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 3
+    }
+  ]
+}

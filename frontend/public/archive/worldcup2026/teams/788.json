@@ -1,0 +1,252 @@
+{
+  "team": {
+    "id": 788,
+    "name": "Switzerland",
+    "tla": "SUI",
+    "crest_url": "/archive/worldcup2026/crests/788.svg"
+  },
+  "group_name": "B",
+  "standing": {
+    "position": 1,
+    "team": {
+      "id": 788,
+      "name": "Switzerland",
+      "tla": "SUI",
+      "crest_url": "/archive/worldcup2026/crests/788.svg"
+    },
+    "played": 3,
+    "won": 2,
+    "drawn": 1,
+    "lost": 0,
+    "goals_for": 7,
+    "goals_against": 3,
+    "goal_difference": 4,
+    "points": 7
+  },
+  "matches": [
+    {
+      "id": 537334,
+      "stage": "GROUP_STAGE",
+      "group_name": "B",
+      "utc_date": "2026-06-13T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8030,
+        "name": "Qatar",
+        "tla": "QAT",
+        "crest_url": "/archive/worldcup2026/crests/8030.svg"
+      },
+      "away_team": {
+        "id": 788,
+        "name": "Switzerland",
+        "tla": "SUI",
+        "crest_url": "/archive/worldcup2026/crests/788.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": null
+    },
+    {
+      "id": 537335,
+      "stage": "GROUP_STAGE",
+      "group_name": "B",
+      "utc_date": "2026-06-18T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 788,
+        "name": "Switzerland",
+        "tla": "SUI",
+        "crest_url": "/archive/worldcup2026/crests/788.svg"
+      },
+      "away_team": {
+        "id": 1060,
+        "name": "Bosnia-Herzegovina",
+        "tla": "BIH",
+        "crest_url": "/archive/worldcup2026/crests/bosnia.svg"
+      },
+      "score": {
+        "home": 4,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 788
+    },
+    {
+      "id": 537337,
+      "stage": "GROUP_STAGE",
+      "group_name": "B",
+      "utc_date": "2026-06-24T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 788,
+        "name": "Switzerland",
+        "tla": "SUI",
+        "crest_url": "/archive/worldcup2026/crests/788.svg"
+      },
+      "away_team": {
+        "id": 828,
+        "name": "Canada",
+        "tla": "CAN",
+        "crest_url": "/archive/worldcup2026/crests/canada.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 788
+    },
+    {
+      "id": 537429,
+      "stage": "LAST_32",
+      "group_name": null,
+      "utc_date": "2026-07-03T03:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 788,
+        "name": "Switzerland",
+        "tla": "SUI",
+        "crest_url": "/archive/worldcup2026/crests/788.svg"
+      },
+      "away_team": {
+        "id": 778,
+        "name": "Algeria",
+        "tla": "ALG",
+        "crest_url": "/archive/worldcup2026/crests/algeria.svg"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 788
+    },
+    {
+      "id": 537382,
+      "stage": "LAST_16",
+      "group_name": null,
+      "utc_date": "2026-07-07T20:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 788,
+        "name": "Switzerland",
+        "tla": "SUI",
+        "crest_url": "/archive/worldcup2026/crests/788.svg"
+      },
+      "away_team": {
+        "id": 818,
+        "name": "Colombia",
+        "tla": "COL",
+        "crest_url": "/archive/worldcup2026/crests/818.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "penalties_home": 4,
+        "penalties_away": 3,
+        "duration": "PENALTY_SHOOTOUT"
+      },
+      "winner_team_id": 788
+    },
+    {
+      "id": 537386,
+      "stage": "QUARTER_FINALS",
+      "group_name": null,
+      "utc_date": "2026-07-12T01:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 762,
+        "name": "Argentina",
+        "tla": "ARG",
+        "crest_url": "/archive/worldcup2026/crests/762.png"
+      },
+      "away_team": {
+        "id": 788,
+        "name": "Switzerland",
+        "tla": "SUI",
+        "crest_url": "/archive/worldcup2026/crests/788.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "EXTRA_TIME"
+      },
+      "winner_team_id": 762
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 212309,
+      "player_name": "Johan Manzambi",
+      "nationality": "Switzerland",
+      "team_id": 788,
+      "team_tla": "SUI",
+      "team_crest": "/archive/worldcup2026/crests/788.svg",
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "played_matches": 4
+    },
+    {
+      "player_id": 3483,
+      "player_name": "Breel Embolo",
+      "nationality": "Switzerland",
+      "team_id": 788,
+      "team_tla": "SUI",
+      "team_crest": "/archive/worldcup2026/crests/788.svg",
+      "goals": 2,
+      "assists": 2,
+      "penalties": 1,
+      "played_matches": 6
+    },
+    {
+      "player_id": 31913,
+      "player_name": "Ruben Vargas",
+      "nationality": "Switzerland",
+      "team_id": 788,
+      "team_tla": "SUI",
+      "team_crest": "/archive/worldcup2026/crests/788.svg",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played_matches": 6
+    },
+    {
+      "player_id": 77641,
+      "player_name": "Dan Ndoye",
+      "nationality": "Switzerland",
+      "team_id": 788,
+      "team_tla": "SUI",
+      "team_crest": "/archive/worldcup2026/crests/788.svg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 6
+    },
+    {
+      "player_id": 3477,
+      "player_name": "Granit Xhaka",
+      "nationality": "Switzerland",
+      "team_id": 788,
+      "team_tla": "SUI",
+      "team_crest": "/archive/worldcup2026/crests/788.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": 1,
+      "played_matches": 6
+    }
+  ]
+}

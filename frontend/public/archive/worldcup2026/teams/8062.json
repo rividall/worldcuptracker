@@ -1,0 +1,123 @@
+{
+  "team": {
+    "id": 8062,
+    "name": "Iraq",
+    "tla": "IRQ",
+    "crest_url": "/archive/worldcup2026/crests/iraq.svg"
+  },
+  "group_name": "I",
+  "standing": {
+    "position": 4,
+    "team": {
+      "id": 8062,
+      "name": "Iraq",
+      "tla": "IRQ",
+      "crest_url": "/archive/worldcup2026/crests/iraq.svg"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 0,
+    "lost": 3,
+    "goals_for": 1,
+    "goals_against": 12,
+    "goal_difference": -11,
+    "points": 0
+  },
+  "matches": [
+    {
+      "id": 537392,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-16T22:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 8062,
+        "name": "Iraq",
+        "tla": "IRQ",
+        "crest_url": "/archive/worldcup2026/crests/iraq.svg"
+      },
+      "away_team": {
+        "id": 8872,
+        "name": "Norway",
+        "tla": "NOR",
+        "crest_url": "/archive/worldcup2026/crests/813.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 4,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 8872
+    },
+    {
+      "id": 537393,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-22T21:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 773,
+        "name": "France",
+        "tla": "FRA",
+        "crest_url": "/archive/worldcup2026/crests/773.svg"
+      },
+      "away_team": {
+        "id": 8062,
+        "name": "Iraq",
+        "tla": "IRQ",
+        "crest_url": "/archive/worldcup2026/crests/iraq.svg"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 773
+    },
+    {
+      "id": 537396,
+      "stage": "GROUP_STAGE",
+      "group_name": "I",
+      "utc_date": "2026-06-26T19:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 804,
+        "name": "Senegal",
+        "tla": "SEN",
+        "crest_url": "/archive/worldcup2026/crests/senegal.svg"
+      },
+      "away_team": {
+        "id": 8062,
+        "name": "Iraq",
+        "tla": "IRQ",
+        "crest_url": "/archive/worldcup2026/crests/iraq.svg"
+      },
+      "score": {
+        "home": 5,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 804
+    }
+  ],
+  "scorers": [
+    {
+      "player_id": 117153,
+      "player_name": "Aymen Hussein",
+      "nationality": "Iraq",
+      "team_id": 8062,
+      "team_tla": "IRQ",
+      "team_crest": "/archive/worldcup2026/crests/iraq.svg",
+      "goals": 1,
+      "assists": null,
+      "penalties": null,
+      "played_matches": 3
+    }
+  ]
+}

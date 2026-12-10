@@ -1,0 +1,110 @@
+{
+  "team": {
+    "id": 1836,
+    "name": "Panama",
+    "tla": "PAN",
+    "crest_url": "/archive/worldcup2026/crests/panama.svg"
+  },
+  "group_name": "L",
+  "standing": {
+    "position": 4,
+    "team": {
+      "id": 1836,
+      "name": "Panama",
+      "tla": "PAN",
+      "crest_url": "/archive/worldcup2026/crests/panama.svg"
+    },
+    "played": 3,
+    "won": 0,
+    "drawn": 0,
+    "lost": 3,
+    "goals_for": 0,
+    "goals_against": 4,
+    "goal_difference": -4,
+    "points": 0
+  },
+  "matches": [
+    {
+      "id": 537410,
+      "stage": "GROUP_STAGE",
+      "group_name": "L",
+      "utc_date": "2026-06-17T23:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 763,
+        "name": "Ghana",
+        "tla": "GHA",
+        "crest_url": "/archive/worldcup2026/crests/ghana.svg"
+      },
+      "away_team": {
+        "id": 1836,
+        "name": "Panama",
+        "tla": "PAN",
+        "crest_url": "/archive/worldcup2026/crests/panama.svg"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 763
+    },
+    {
+      "id": 537412,
+      "stage": "GROUP_STAGE",
+      "group_name": "L",
+      "utc_date": "2026-06-23T23:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 1836,
+        "name": "Panama",
+        "tla": "PAN",
+        "crest_url": "/archive/worldcup2026/crests/panama.svg"
+      },
+      "away_team": {
+        "id": 799,
+        "name": "Croatia",
+        "tla": "CRO",
+        "crest_url": "/archive/worldcup2026/crests/799.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 799
+    },
+    {
+      "id": 537413,
+      "stage": "GROUP_STAGE",
+      "group_name": "L",
+      "utc_date": "2026-06-27T21:00:00Z",
+      "status": "FINISHED",
+      "home_team": {
+        "id": 1836,
+        "name": "Panama",
+        "tla": "PAN",
+        "crest_url": "/archive/worldcup2026/crests/panama.svg"
+      },
+      "away_team": {
+        "id": 770,
+        "name": "England",
+        "tla": "ENG",
+        "crest_url": "/archive/worldcup2026/crests/770.svg"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "penalties_home": null,
+        "penalties_away": null,
+        "duration": "REGULAR"
+      },
+      "winner_team_id": 770
+    }
+  ],
+  "scorers": []
+}
